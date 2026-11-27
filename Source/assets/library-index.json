@@ -1,0 +1,723 @@
+{
+  "schema_version": 2,
+  "root": "C:\\GIS",
+  "resource_root": "C:\\GIS\\Automatic_arcgispro_resources",
+  "templates": [
+    {
+      "id": "coastal-sampling",
+      "title": "沿海多省与采样点",
+      "family": "single",
+      "source_folder": "研究区图1_单张大图_沿海省份与采样点",
+      "files": [
+        {
+          "path": "研究区图1_单张大图_沿海省份与采样点\\国界线.shp",
+          "type": ".shp",
+          "bytes": 580440
+        },
+        {
+          "path": "研究区图1_单张大图_沿海省份与采样点\\研究区图1_单张大图_沿海省份与采样点.jpg",
+          "type": ".jpg",
+          "bytes": 3571263
+        },
+        {
+          "path": "研究区图1_单张大图_沿海省份与采样点\\示例_采样点位.xlsx",
+          "type": ".xlsx",
+          "bytes": 11356
+        },
+        {
+          "path": "研究区图1_单张大图_沿海省份与采样点\\配色.txt",
+          "type": ".txt",
+          "bytes": 206
+        },
+        {
+          "path": "研究区图1_单张大图_沿海省份与采样点\\原始数据\\Mangroves.shp",
+          "type": ".shp",
+          "bytes": 324
+        },
+        {
+          "path": "研究区图1_单张大图_沿海省份与采样点\\原始数据\\Mudflats.shp",
+          "type": ".shp",
+          "bytes": 692
+        },
+        {
+          "path": "研究区图1_单张大图_沿海省份与采样点\\原始数据\\Saltmarshes.shp",
+          "type": ".shp",
+          "bytes": 644
+        },
+        {
+          "path": "研究区图1_单张大图_沿海省份与采样点\\原始数据\\World Ocean Base.lyrx",
+          "type": ".lyrx",
+          "bytes": 3528
+        },
+        {
+          "path": "研究区图1_单张大图_沿海省份与采样点\\原始数据\\一级河流.shp",
+          "type": ".shp",
+          "bytes": 1149940
+        },
+        {
+          "path": "研究区图1_单张大图_沿海省份与采样点\\原始数据\\中国省份.shp",
+          "type": ".shp",
+          "bytes": 1189432
+        },
+        {
+          "path": "研究区图1_单张大图_沿海省份与采样点\\原始数据\\中国陆上边界线.shp",
+          "type": ".shp",
+          "bytes": 187484
+        },
+        {
+          "path": "研究区图1_单张大图_沿海省份与采样点\\原始数据\\十段线.shp",
+          "type": ".shp",
+          "bytes": 3844
+        },
+        {
+          "path": "研究区图1_单张大图_沿海省份与采样点\\工程文件\\地数空间_研究区图1_单张大图_工程文件.ppkx",
+          "type": ".ppkx",
+          "bytes": 1919516
+        },
+        {
+          "path": "研究区图1_单张大图_沿海省份与采样点\\工程文件\\布局.jpg",
+          "type": ".jpg",
+          "bytes": 3571263
+        },
+        {
+          "path": "研究区图1_单张大图_沿海省份与采样点\\数据处理\\研究区_陆上临海省份2.shp",
+          "type": ".shp",
+          "bytes": 223712
+        }
+      ],
+      "source_notes": [
+        "\r\n\r\n采样点颜色\r\nMudflats #ff00c5\r\nMangroves #0071fe\r\nSalt marshes#e79900\r\n\r\n18号\r\n\r\n紫色边界#9987DB\r\n\r\n渤海颜色 天青石色 #005CE6\r\n\r\n18号.\r\n\r\n注意投影的问题\r\n\r\nHong Kong \r\nMacao\r\n\r\n"
+      ],
+      "validation": "source-indexed-layout-review-required"
+    },
+    {
+      "id": "province-pair",
+      "title": "省级区位与研究区",
+      "family": "double",
+      "source_folder": "研究区图2_两张组合_贵州",
+      "files": [
+        {
+          "path": "研究区图2_两张组合_贵州\\研究区图2_两张组合_贵州.jpg",
+          "type": ".jpg",
+          "bytes": 8049314
+        },
+        {
+          "path": "研究区图2_两张组合_贵州\\研究区图2_两张组合_贵州.ppkx",
+          "type": ".ppkx",
+          "bytes": 169780786
+        },
+        {
+          "path": "研究区图2_两张组合_贵州\\配色-贵州.txt",
+          "type": ".txt",
+          "bytes": 759
+        },
+        {
+          "path": "研究区图2_两张组合_贵州\\模拟数据\\guizhou.shp",
+          "type": ".shp",
+          "bytes": 23460
+        },
+        {
+          "path": "研究区图2_两张组合_贵州\\模拟数据\\guizhou_市级边界.shp",
+          "type": ".shp",
+          "bytes": 79636
+        },
+        {
+          "path": "研究区图2_两张组合_贵州\\模拟数据\\贵州省_DEM_30m_NASA.tif",
+          "type": ".tif",
+          "bytes": 710958682
+        },
+        {
+          "path": "研究区图2_两张组合_贵州\\测试数据\\贵州市级.shp",
+          "type": ".shp",
+          "bytes": 79636
+        },
+        {
+          "path": "研究区图2_两张组合_贵州\\测试数据\\贵州省.shp",
+          "type": ".shp",
+          "bytes": 23460
+        }
+      ],
+      "source_notes": [
+        "绿色73A415\r\n\r\n中国-棕榈绿，竖着第四个\r\n\r\n名字标注 是24pt 加粗 灰色阴影  正数第五个 x偏移1pt\r\n\r\n贵州在中国位置，红和绿都是 竖着第四个\r\n\r\n国界线阴影 灰色 竖着第三个2pt  7pt\r\n\r\n经纬度间隔2和20\r\n\r\n\r\n50s 前言\r\n4分53 研究区提取\r\n16分09美化\r\n\r\n研究区图ArcGIS Pro实战主义教程第二期，研究区图系列，两张组合，后期还会拓展两张组合 三张组合，机器学习预处理等，有推荐的区域可以评论，区域我都随机选的，19.9打包订阅后续所有教程的工程文件-源数据-研究区图资源包！包括常用底图-省市县村行政区-土地利用-水系等，单期9.9     \r\n\r\n实战主义ArcGISPro研究区图第二期\r\n\r\n\r\n\r\n"
+      ],
+      "validation": "source-indexed-layout-review-required"
+    },
+    {
+      "id": "terrain-landcover",
+      "title": "区位、高程与土地利用",
+      "family": "triple",
+      "source_folder": "研究区图3_三张组合_山西",
+      "files": [
+        {
+          "path": "研究区图3_三张组合_山西\\clcd_lucc_shanxi2023.tif",
+          "type": ".tif",
+          "bytes": 20326149
+        },
+        {
+          "path": "研究区图3_三张组合_山西\\山西_市级边界.shp",
+          "type": ".shp",
+          "bytes": 67596
+        },
+        {
+          "path": "研究区图3_三张组合_山西\\山西省.shp",
+          "type": ".shp",
+          "bytes": 16924
+        },
+        {
+          "path": "研究区图3_三张组合_山西\\山西省_DEM_30m_NASA.tif",
+          "type": ".tif",
+          "bytes": 692211870
+        },
+        {
+          "path": "研究区图3_三张组合_山西\\配色.txt",
+          "type": ".txt",
+          "bytes": 28
+        }
+      ],
+      "source_notes": [
+        "土地利用配色：高程6"
+      ],
+      "validation": "source-indexed-layout-review-required"
+    },
+    {
+      "id": "terrain-landcover-shaanxi",
+      "title": "区位、高程与土地利用",
+      "family": "triple",
+      "source_folder": "研究区图4_三张组合_陕西",
+      "files": [
+        {
+          "path": "研究区图4_三张组合_陕西\\研究区图4_三张组合_陕西.jpg",
+          "type": ".jpg",
+          "bytes": 7397529
+        },
+        {
+          "path": "研究区图4_三张组合_陕西\\研究区图4_三张组合_陕西.ppkx",
+          "type": ".ppkx",
+          "bytes": 977737256
+        },
+        {
+          "path": "研究区图4_三张组合_陕西\\研究区图4_三张组合_陕西2.jpg",
+          "type": ".jpg",
+          "bytes": 7518515
+        },
+        {
+          "path": "研究区图4_三张组合_陕西\\研究区图4_三张组合_陕西3.jpg",
+          "type": ".jpg",
+          "bytes": 7411121
+        },
+        {
+          "path": "研究区图4_三张组合_陕西\\配色_陕西.txt",
+          "type": ".txt",
+          "bytes": 1350
+        },
+        {
+          "path": "研究区图4_三张组合_陕西\\data\\LUCC_CLCD_Shanxi.tif",
+          "type": ".tif",
+          "bytes": 21359022
+        },
+        {
+          "path": "研究区图4_三张组合_陕西\\data\\陕西_市界.shp",
+          "type": ".shp",
+          "bytes": 76004
+        },
+        {
+          "path": "研究区图4_三张组合_陕西\\data\\陕西_省界.shp",
+          "type": ".shp",
+          "bytes": 24076
+        },
+        {
+          "path": "研究区图4_三张组合_陕西\\data\\陕西省_DEM_NASA.tif",
+          "type": ".tif",
+          "bytes": 1174876722
+        },
+        {
+          "path": "研究区图4_三张组合_陕西\\data录制\\CLCD_shanxi_2023.tif",
+          "type": ".tif",
+          "bytes": 21359022
+        },
+        {
+          "path": "研究区图4_三张组合_陕西\\data录制\\陕西市.shp",
+          "type": ".shp",
+          "bytes": 76004
+        },
+        {
+          "path": "研究区图4_三张组合_陕西\\data录制\\陕西省.shp",
+          "type": ".shp",
+          "bytes": 24076
+        }
+      ],
+      "source_notes": [
+        "实战主义ArcGISPro教程第三期，三张组合，本期我们选择陕西省为研究区，今天我们就来复现一下这张图\r\n\r\nMyProject5-三张组合-陕西-录制\r\n\r\n中国投影-clcd自带的投影\r\n图层顺序\r\n十段线——2pt-8pt 正数第四个灰色\r\n国界线——倒数第三个黑色 2pt\r\n陕西省界——第二列绿色第二个，浅苹果色\r\n省——第五个灰色 2pt\r\nWorld Topographic Map - No Labels\r\n山体阴影\r\n\r\n海拔\r\n配色——高程#5____自然断点法五类配色\r\n\r\nLUCC\r\n\r\n1号 #FDEEC1——Cropland\r\n2号 #5C8944——Forest\r\n3号 #329F2E——Shrub\r\n4号 #A9D079——Grassland\r\n5号 #1C67B2——Water\r\n6号 #5E79FD——Ice\r\n7号 #CCBAA2——Barren\r\n8号 #E34291——Impervious\r\n\r\n字体\r\n图a——18-16\r\n\r\n图例14\r\n标题18\r\n\r\nabc序号用26pt\r\n\r\n经纬网间隔 分别是20度与2.5度\r\n\r\n地图框 长宽\r\n宽117，长135\r\n宽122，长204\r\n\r\n研究区图ArcGIS Pro教程第三期\r\n实战主义ArcGISPro研究区图第三期 \r\n本期选择陕西省作为案例，这是咱们第三期-研究区图系列-三张组合，下期预告:云南！后期还会拓展机器学习预处理等，有推荐的区域欢迎评论交流~\r\n\r\n00:33\r\n引言\r\n05:56\r\n研究区提取\r\n09:06\r\n11:44\r\n18:03\r\n图a美化未添加章节简介\r\n图b美化未添加章节简介\r\n图c美化\r\n55:38\r\n版面配置\r\n"
+      ],
+      "validation": "live-verified-shaanxi-2026-10-16"
+    },
+    {
+      "id": "province-shadow",
+      "title": "省级地形与边界阴影",
+      "family": "double",
+      "source_folder": "研究区图5_两张组合_云南",
+      "files": [
+        {
+          "path": "研究区图5_两张组合_云南\\两张组合-云南.jpg",
+          "type": ".jpg",
+          "bytes": 4952017
+        },
+        {
+          "path": "研究区图5_两张组合_云南\\布局.jpg",
+          "type": ".jpg",
+          "bytes": 4931804
+        },
+        {
+          "path": "研究区图5_两张组合_云南\\研究区图5_两张组合_云南.ppkx",
+          "type": ".ppkx",
+          "bytes": 570449269
+        },
+        {
+          "path": "研究区图5_两张组合_云南\\配色_云南.txt",
+          "type": ".txt",
+          "bytes": 456
+        },
+        {
+          "path": "研究区图5_两张组合_云南\\data\\Yunnan.shp",
+          "type": ".shp",
+          "bytes": 87004
+        },
+        {
+          "path": "研究区图5_两张组合_云南\\data\\云南省_DEM_30m分辨率_NASA数据.tif",
+          "type": ".tif",
+          "bytes": 1816946658
+        },
+        {
+          "path": "研究区图5_两张组合_云南\\data录制\\Yunnan.shp",
+          "type": ".shp",
+          "bytes": 87004
+        }
+      ],
+      "source_notes": [
+        "实战主义ArcGISPro 教程 研究区图第四期，本期我们选择的研究区是云南\r\n\r\n投影-投影坐标系-Continental-Asia-Asia_Lambert_Conformal_Conic\r\n\r\n图1\r\nstudy area 0.7pt 配色是正数第三个灰色  边界是深灰色 \r\n\r\n大洲---倒数第五个灰色 1pt\r\n\r\n十段线\r\n河流\r\n国界线\r\n云南\r\ncontinent\r\n\r\n图2-云南边界阴影-2pt-倒数第四个灰色\r\n\r\n经纬网 20度和2度 \r\n20-20-10\r\n2-2-1\r\n\r\n169\r\n162\r\n\r\n177\r\n163\r\n\r\n"
+      ],
+      "validation": "source-indexed-layout-review-required"
+    },
+    {
+      "id": "watershed",
+      "title": "流域与多尺度区位",
+      "family": "watershed",
+      "source_folder": "研究区图6_珠江流域",
+      "files": [
+        {
+          "path": "研究区图6_珠江流域\\珠江流域-地数空间.jpg",
+          "type": ".jpg",
+          "bytes": 4986333
+        },
+        {
+          "path": "研究区图6_珠江流域\\珠江流域—地数空间.ppkx",
+          "type": ".ppkx",
+          "bytes": 1153083459
+        },
+        {
+          "path": "研究区图6_珠江流域\\配色.txt",
+          "type": ".txt",
+          "bytes": 755
+        },
+        {
+          "path": "研究区图6_珠江流域\\data\\zhujiang.shp",
+          "type": ".shp",
+          "bytes": 106444
+        },
+        {
+          "path": "研究区图6_珠江流域\\data\\zhujiang_流域边界.shp",
+          "type": ".shp",
+          "bytes": 371764
+        },
+        {
+          "path": "研究区图6_珠江流域\\data\\zhujiang_融合流域边界.shp",
+          "type": ".shp",
+          "bytes": 122028
+        },
+        {
+          "path": "研究区图6_珠江流域\\data录制\\zhujiang.shp",
+          "type": ".shp",
+          "bytes": 106444
+        }
+      ],
+      "source_notes": [
+        "最终落在了咱们的，实战主义ArcgisPro教程研究区图 第五期，珠江流域，本期我们就来复现一下这张图\r\n图例：居中对齐——顶部对齐——垂直分布\r\n\r\n图1球：搜索 EPSG编号 54049——中心经度107——中心纬度27——高度5500000\r\ncontinent_正数第四个灰色4pt\r\n\r\nAsia Lambert Conformal Conic\r\n\r\n黄色：丝兰黄——透明度40%\r\n河流：蓝色 竖着第四个 2pt\r\n\r\n\r\n底图：山体阴影-World ocean base—World Terrain Base\r\n\r\n图4：自然断点法——黄绿——六类\r\n流域边界 ——倒数第四个灰色2pt\r\n省界上——正数第四个灰色——透明度80\r\n省界下——轮廓2pt——倒数第五个灰色\r\n\r\n地图框：\r\n113，108\r\n138,108\r\n\r\n258，127\r\n"
+      ],
+      "validation": "source-indexed-layout-review-required"
+    },
+    {
+      "id": "district",
+      "title": "区县与多级行政区位",
+      "family": "district",
+      "source_folder": "研究区图7_江宁区",
+      "files": [
+        {
+          "path": "研究区图7_江宁区\\第七期-县级研究区图-江宁区-地数空间.ppkx",
+          "type": ".ppkx",
+          "bytes": 702681
+        },
+        {
+          "path": "研究区图7_江宁区\\data\\江宁区.shp",
+          "type": ".shp",
+          "bytes": 2556
+        }
+      ],
+      "source_notes": [],
+      "validation": "source-indexed-layout-review-required"
+    }
+  ],
+  "resources": [
+    {
+      "path": "全国分省dem\\上海市_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 36882394
+    },
+    {
+      "path": "全国分省dem\\云南省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 1816771578
+    },
+    {
+      "path": "全国分省dem\\内蒙古自治区_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 11930046244
+    },
+    {
+      "path": "全国分省dem\\北京市_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 87699564
+    },
+    {
+      "path": "全国分省dem\\台湾省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 281436058
+    },
+    {
+      "path": "全国分省dem\\吉林省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 1363490610
+    },
+    {
+      "path": "全国分省dem\\四川省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 2399514530
+    },
+    {
+      "path": "全国分省dem\\天津市_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 59756178
+    },
+    {
+      "path": "全国分省dem\\宁夏回族自治区_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 363406492
+    },
+    {
+      "path": "全国分省dem\\安徽省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 649764288
+    },
+    {
+      "path": "全国分省dem\\山东省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 823474792
+    },
+    {
+      "path": "全国分省dem\\山西省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 692211870
+    },
+    {
+      "path": "全国分省dem\\广东省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 1049002938
+    },
+    {
+      "path": "全国分省dem\\广西壮族自治区_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 1082488986
+    },
+    {
+      "path": "全国分省dem\\新疆维吾尔自治区_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 8808644984
+    },
+    {
+      "path": "全国分省dem\\未定国界_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 517995240
+    },
+    {
+      "path": "全国分省dem\\江苏省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 630932922
+    },
+    {
+      "path": "全国分省dem\\江西省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 711948426
+    },
+    {
+      "path": "全国分省dem\\河北省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 1088619910
+    },
+    {
+      "path": "全国分省dem\\河南省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 812402982
+    },
+    {
+      "path": "全国分省dem\\浙江省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 503973500
+    },
+    {
+      "path": "全国分省dem\\海南省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 189725538
+    },
+    {
+      "path": "全国分省dem\\湖北省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 854224674
+    },
+    {
+      "path": "全国分省dem\\湖南省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 778071378
+    },
+    {
+      "path": "全国分省dem\\澳门特别行政区_DEM_30m分辨率_SRTM数据.tif",
+      "type": ".tif",
+      "bytes": 194802
+    },
+    {
+      "path": "全国分省dem\\甘肃省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 4328302900
+    },
+    {
+      "path": "全国分省dem\\福建省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 600520006
+    },
+    {
+      "path": "全国分省dem\\西藏自治区_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 5173916108
+    },
+    {
+      "path": "全国分省dem\\贵州省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 710958682
+    },
+    {
+      "path": "全国分省dem\\辽宁省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 858527964
+    },
+    {
+      "path": "全国分省dem\\重庆市_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 513833654
+    },
+    {
+      "path": "全国分省dem\\陕西省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 1174876722
+    },
+    {
+      "path": "全国分省dem\\青海省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 2697255288
+    },
+    {
+      "path": "全国分省dem\\香港特别行政区_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 6359886
+    },
+    {
+      "path": "全国分省dem\\黑龙江省_DEM_30m分辨率_NASA数据.tif",
+      "type": ".tif",
+      "bytes": 3654545118
+    },
+    {
+      "path": "全国自然保护区\\nature_reserve.geojson",
+      "type": ".geojson",
+      "bytes": 17846271
+    },
+    {
+      "path": "全国自然保护区\\全国自然保护区_面_by giser.cloud_2024-04-15.shp",
+      "type": ".shp",
+      "bytes": 1746636
+    },
+    {
+      "path": "土地利用\\CLCD_v01_2005_albert.tif",
+      "type": ".tif",
+      "bytes": 792345912
+    },
+    {
+      "path": "土地利用\\CLCD_v01_2010_albert.tif",
+      "type": ".tif",
+      "bytes": 796024563
+    },
+    {
+      "path": "土地利用\\CLCD_v01_2015_albert.tif",
+      "type": ".tif",
+      "bytes": 810512709
+    },
+    {
+      "path": "土地利用\\CLCD_v01_2019_albert.tif",
+      "type": ".tif",
+      "bytes": 811657603
+    },
+    {
+      "path": "土地利用\\CLCD_v01_2023_albert.tif",
+      "type": ".tif",
+      "bytes": 790333470
+    },
+    {
+      "path": "底图\\Community-2.lyrx",
+      "type": ".lyrx",
+      "bytes": 3879
+    },
+    {
+      "path": "底图\\ExportedFiles.lyrx",
+      "type": ".lyrx",
+      "bytes": 7806
+    },
+    {
+      "path": "底图\\Hybrid Reference Layer.lyrx",
+      "type": ".lyrx",
+      "bytes": 3973
+    },
+    {
+      "path": "底图\\National Geographic Style Base.lyrx",
+      "type": ".lyrx",
+      "bytes": 4427
+    },
+    {
+      "path": "底图\\National Geographic Style.lyrx",
+      "type": ".lyrx",
+      "bytes": 3911
+    },
+    {
+      "path": "底图\\OpenStreetMap.lyrx",
+      "type": ".lyrx",
+      "bytes": 1166
+    },
+    {
+      "path": "底图\\World Hillshade.lyrx",
+      "type": ".lyrx",
+      "bytes": 1736
+    },
+    {
+      "path": "底图\\World Imagery.lyrx",
+      "type": ".lyrx",
+      "bytes": 4151
+    },
+    {
+      "path": "底图\\World Ocean Base.lyrx",
+      "type": ".lyrx",
+      "bytes": 1723
+    },
+    {
+      "path": "底图\\World Street Map (with Relief - Community Maps).lyrx",
+      "type": ".lyrx",
+      "bytes": 1200
+    },
+    {
+      "path": "底图\\World Topographic Map - No Labels.lyrx",
+      "type": ".lyrx",
+      "bytes": 2997
+    },
+    {
+      "path": "底图\\World Topographic Map.lyrx",
+      "type": ".lyrx",
+      "bytes": 3702
+    },
+    {
+      "path": "底图\\World_Terrain_Base.lyrx",
+      "type": ".lyrx",
+      "bytes": 4002
+    },
+    {
+      "path": "底图\\World_Terrain_Base2.lyrx",
+      "type": ".lyrx",
+      "bytes": 3604
+    },
+    {
+      "path": "底图\\山体阴影.lyrx",
+      "type": ".lyrx",
+      "bytes": 4181
+    },
+    {
+      "path": "底图\\注意事项.txt",
+      "type": ".txt",
+      "bytes": 102
+    },
+    {
+      "path": "行政区划\\1.洲际边界\\Asia.shp",
+      "type": ".shp",
+      "bytes": 673092
+    },
+    {
+      "path": "行政区划\\1.洲际边界\\continent.shp",
+      "type": ".shp",
+      "bytes": 2907728
+    },
+    {
+      "path": "行政区划\\1.洲际边界\\world.shp",
+      "type": ".shp",
+      "bytes": 513128
+    },
+    {
+      "path": "行政区划\\1.洲际边界\\world2.shp",
+      "type": ".shp",
+      "bytes": 264776
+    },
+    {
+      "path": "行政区划\\2.省\\省.shp",
+      "type": ".shp",
+      "bytes": 1189432
+    },
+    {
+      "path": "行政区划\\3.市\\市.shp",
+      "type": ".shp",
+      "bytes": 2984264
+    },
+    {
+      "path": "行政区划\\4.县\\县.shp",
+      "type": ".shp",
+      "bytes": 6967736
+    },
+    {
+      "path": "行政区划\\5.乡镇\\乡镇级行政区划合集.shp",
+      "type": ".shp",
+      "bytes": 349262540
+    },
+    {
+      "path": "行政区划\\6.十段线_中国陆上边界线_海岸线_国界线\\中国海岸线.shp",
+      "type": ".shp",
+      "bytes": 320756
+    },
+    {
+      "path": "行政区划\\6.十段线_中国陆上边界线_海岸线_国界线\\中国陆上边界线.shp",
+      "type": ".shp",
+      "bytes": 187484
+    },
+    {
+      "path": "行政区划\\6.十段线_中国陆上边界线_海岸线_国界线\\十段线.shp",
+      "type": ".shp",
+      "bytes": 3844
+    },
+    {
+      "path": "行政区划\\6.十段线_中国陆上边界线_海岸线_国界线\\国界线.shp",
+      "type": ".shp",
+      "bytes": 580440
+    }
+  ],
+  "dem_file_count": 35,
+  "dem_status": "files_present_coverage_requires_validation"
+}

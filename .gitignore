@@ -1,0 +1,30 @@
+# Build products
+Source/artifacts/
+Source/native/bin/
+Source/native/obj/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Visual Studio / user-specific
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs and local settings
+logs/
+*.log
+settings.json
+
+# Local virtualenvs (README's MCP example uses .venv-mcp)
+.venv/
+.venv-mcp/
+venv/
+env/
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store

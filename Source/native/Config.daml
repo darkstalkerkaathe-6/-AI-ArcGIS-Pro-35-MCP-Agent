@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArcGIS defaultAssembly="Codex.ProLive.dll" defaultNamespace="Codex.ProLive" xmlns="http://schemas.esri.com/DADF/Registry">
+  <AddInInfo id="{61E26DE3-15E0-45EA-9B0D-F4382140B6BC}" version="2.2.4" desktopVersion="3.6">
+    <Name>Automatic ArcGIS Pro</Name>
+    <Description>Local MCP bridge using native ArcGIS Pro thread dispatch. No Python-window polling.</Description>
+    <Author>Local GIS Tools</Author>
+    <Company>Local GIS Tools</Company>
+    <Date>2026-11-07</Date>
+    <Subject>Mapping</Subject>
+  </AddInInfo>
+  <modules>
+    <insertModule id="Codex_ProLive_Module" className="BridgeModule" autoLoad="true" caption="Pro Live Bridge">
+      <groups>
+        <group id="Codex_ProLive_Group" caption="Automatic ArcGIS Pro" appearsOnAddInTab="true">
+          <button refID="Codex_ProLive_Toggle" size="large" />
+        </group>
+      </groups>
+      <controls>
+        <button id="Codex_ProLive_Toggle" className="ToggleBridgeButton" caption="连接状态" loadOnClick="true">
+          <tooltip heading="连接状态">查看已连接的 AI、任务进度和日志。<disabledText /></tooltip>
+        </button>
+      </controls>
+    </insertModule>
+  </modules>
+</ArcGIS>
+
+

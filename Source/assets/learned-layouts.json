@@ -1,0 +1,724 @@
+[
+  {
+    "template": "coastal-sampling",
+    "source_package": "研究区图1_单张大图_沿海省份与采样点\\工程文件\\地数空间_研究区图1_单张大图_工程文件.ppkx",
+    "layouts": [
+      {
+        "definition": "assets\\templates\\coastal-sampling\\__2.json",
+        "name": "布局",
+        "page": {
+          "type": "CIMPage",
+          "height": 297,
+          "width": 420,
+          "units": {
+            "uwkid": 1025
+          },
+          "showRulers": true,
+          "showGuides": true,
+          "smallestRulerDivision": 0.01,
+          "showMargin": true
+        },
+        "elements": [
+          {
+            "name": "地图框",
+            "type": "CIMMapFrame"
+          },
+          {
+            "name": "文本",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "地图框 1",
+            "type": "CIMMapFrame"
+          },
+          {
+            "name": "矩形",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "指北针",
+            "type": "CIMMarkerNorthArrow"
+          },
+          {
+            "name": "比例尺",
+            "type": "CIMDoubleFillScaleBar"
+          },
+          {
+            "name": "标题",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "组元素 2",
+            "type": "CIMGroupElement"
+          },
+          {
+            "name": "组元素 3",
+            "type": "CIMGroupElement"
+          },
+          {
+            "name": "文本 1",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "文本 2",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "文本 3",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "文本 4",
+            "type": "CIMGraphicElement"
+          }
+        ]
+      }
+    ],
+    "status": "source-layout-extracted-not-live-verified"
+  },
+  {
+    "template": "province-pair",
+    "source_package": "研究区图2_两张组合_贵州\\研究区图2_两张组合_贵州.ppkx",
+    "layouts": [
+      {
+        "definition": "assets\\templates\\province-pair\\__2.json",
+        "name": "布局",
+        "page": {
+          "type": "CIMPage",
+          "height": 297,
+          "width": 420,
+          "units": {
+            "uwkid": 1025
+          },
+          "showRulers": true,
+          "showGuides": true,
+          "smallestRulerDivision": 0.01,
+          "showMargin": true
+        },
+        "elements": [
+          {
+            "name": "贵州",
+            "type": "CIMMapFrame"
+          },
+          {
+            "name": "中国",
+            "type": "CIMMapFrame"
+          },
+          {
+            "name": "文本",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "指北针",
+            "type": "CIMMarkerNorthArrow"
+          },
+          {
+            "name": "文本 1",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "文本 2",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "文本 3",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "文本 4",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "比例尺",
+            "type": "CIMDoubleFillScaleBar"
+          },
+          {
+            "name": "2888",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "图面 2",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "2888 1",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "图面 5",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "图面 6",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "图面 7",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "比例尺 1",
+            "type": "CIMDoubleFillScaleBar"
+          },
+          {
+            "name": "2888 2",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "2888 3",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "2888 4",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "组元素",
+            "type": "CIMGroupElement"
+          },
+          {
+            "name": "文本 5",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "文本 6",
+            "type": "CIMGraphicElement"
+          }
+        ]
+      }
+    ],
+    "status": "source-layout-extracted-not-live-verified"
+  },
+  {
+    "template": "terrain-landcover-shaanxi",
+    "source_package": "研究区图4_三张组合_陕西\\研究区图4_三张组合_陕西.ppkx",
+    "layouts": [
+      {
+        "definition": "assets\\templates\\terrain-landcover-shaanxi\\__2.json",
+        "name": "布局",
+        "page": {
+          "type": "CIMPage",
+          "height": 297,
+          "width": 420,
+          "units": {
+            "uwkid": 1025
+          },
+          "showRulers": true,
+          "showGuides": true,
+          "smallestRulerDivision": 0.01,
+          "showMargin": true
+        },
+        "elements": [
+          {
+            "name": "CHINA",
+            "type": "CIMMapFrame"
+          },
+          {
+            "name": "LUCC",
+            "type": "CIMMapFrame"
+          },
+          {
+            "name": "海拔",
+            "type": "CIMMapFrame"
+          },
+          {
+            "name": "文本",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "指北针",
+            "type": "CIMMarkerNorthArrow"
+          },
+          {
+            "name": "指北针 1",
+            "type": "CIMMarkerNorthArrow"
+          },
+          {
+            "name": "比例尺",
+            "type": "CIMScaleLine"
+          },
+          {
+            "name": "比例尺 1",
+            "type": "CIMScaleLine"
+          },
+          {
+            "name": "比例尺 2",
+            "type": "CIMScaleLine"
+          },
+          {
+            "name": "图面",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "图面 1",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "国界线",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "图面 2",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "标题",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "国界线 1",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "国界线 2",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "指北针 2",
+            "type": "CIMMarkerNorthArrow"
+          },
+          {
+            "name": "矩形",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "标题 1",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "标题 2",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "99 - 729.322",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "图面 3",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "图面 4",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "图面 5",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "图面 6",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "图面 7",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "99 - 729.322 1",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "99 - 729.322 2",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "99 - 729.322 3",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "99 - 729.322 4",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "Value 2",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "图面 26",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "组元素 1",
+            "type": "CIMGroupElement"
+          },
+          {
+            "name": "图面 18",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "图面 19",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "图面 20",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "99 - 729.322 10",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "99 - 729.322 11",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "99 - 729.322 13",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "文本 1",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "文本 2",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "文本 3",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "标题 3",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "标题 4",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "99 - 729.322 12",
+            "type": "CIMGraphicElement"
+          }
+        ]
+      }
+    ],
+    "status": "source-layout-extracted-not-live-verified"
+  },
+  {
+    "template": "province-shadow",
+    "source_package": "研究区图5_两张组合_云南\\研究区图5_两张组合_云南.ppkx",
+    "layouts": [
+      {
+        "definition": "assets\\templates\\province-shadow\\__2.json",
+        "name": "布局",
+        "page": {
+          "type": "CIMPage",
+          "height": 297,
+          "width": 420,
+          "units": {
+            "uwkid": 1025
+          },
+          "showRulers": true,
+          "showGuides": true,
+          "smallestRulerDivision": 0.01,
+          "showMargin": true
+        },
+        "elements": [
+          {
+            "name": "地图框",
+            "type": "CIMMapFrame"
+          },
+          {
+            "name": "地图框 1",
+            "type": "CIMMapFrame"
+          },
+          {
+            "name": "指北针",
+            "type": "CIMMarkerNorthArrow"
+          },
+          {
+            "name": "指北针 1",
+            "type": "CIMMarkerNorthArrow"
+          },
+          {
+            "name": "矩形",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "地图框 2",
+            "type": "CIMMapFrame"
+          },
+          {
+            "name": "矩形 1",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "线",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "线 1",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "比例尺",
+            "type": "CIMDoubleFillScaleBar"
+          },
+          {
+            "name": "比例尺 1",
+            "type": "CIMDoubleFillScaleBar"
+          },
+          {
+            "name": "标题",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "组元素",
+            "type": "CIMGroupElement"
+          },
+          {
+            "name": "hyd1_4l",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "图面 4",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "组元素 1",
+            "type": "CIMGroupElement"
+          },
+          {
+            "name": "标题 1",
+            "type": "CIMGraphicElement"
+          }
+        ]
+      }
+    ],
+    "status": "source-layout-extracted-not-live-verified"
+  },
+  {
+    "template": "watershed",
+    "source_package": "研究区图6_珠江流域\\珠江流域—地数空间.ppkx",
+    "layouts": [
+      {
+        "definition": "assets\\templates\\watershed\\__3.json",
+        "name": "布局",
+        "page": {
+          "type": "CIMPage",
+          "height": 297,
+          "width": 420,
+          "units": {
+            "uwkid": 1025
+          },
+          "showRulers": true,
+          "showGuides": true,
+          "smallestRulerDivision": 0.01,
+          "showMargin": true
+        },
+        "elements": [
+          {
+            "name": "文本",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "地图框",
+            "type": "CIMMapFrame"
+          },
+          {
+            "name": "地图框 1",
+            "type": "CIMMapFrame"
+          },
+          {
+            "name": "地图框 2",
+            "type": "CIMMapFrame"
+          },
+          {
+            "name": "指北针",
+            "type": "CIMMarkerNorthArrow"
+          },
+          {
+            "name": "指北针 1",
+            "type": "CIMMarkerNorthArrow"
+          },
+          {
+            "name": "地图框 3",
+            "type": "CIMMapFrame"
+          },
+          {
+            "name": "矩形",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "文本 1",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "文本 2",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "文本 3",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "图面 4",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "标题",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "hyd1_4l 1",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "比例尺",
+            "type": "CIMDoubleFillScaleBar"
+          },
+          {
+            "name": "比例尺 1",
+            "type": "CIMDoubleFillScaleBar"
+          },
+          {
+            "name": "组元素 2",
+            "type": "CIMGroupElement"
+          },
+          {
+            "name": "组元素 1",
+            "type": "CIMGroupElement"
+          },
+          {
+            "name": "标题 2",
+            "type": "CIMGraphicElement"
+          }
+        ]
+      }
+    ],
+    "status": "source-layout-extracted-not-live-verified"
+  },
+  {
+    "template": "district",
+    "source_package": "研究区图7_江宁区\\第七期-县级研究区图-江宁区-地数空间.ppkx",
+    "layouts": [
+      {
+        "definition": "assets\\templates\\district\\__2.json",
+        "name": "布局",
+        "page": {
+          "type": "CIMPage",
+          "height": 297,
+          "width": 420,
+          "units": {
+            "uwkid": 1025
+          },
+          "showRulers": true,
+          "showGuides": true,
+          "smallestRulerDivision": 0.01,
+          "showMargin": true
+        },
+        "elements": [
+          {
+            "name": "地图框",
+            "type": "CIMMapFrame"
+          },
+          {
+            "name": "地图框 1",
+            "type": "CIMMapFrame"
+          },
+          {
+            "name": "地图框 2",
+            "type": "CIMMapFrame"
+          },
+          {
+            "name": "地图框 3",
+            "type": "CIMMapFrame"
+          },
+          {
+            "name": "地图框 4",
+            "type": "CIMMapFrame"
+          },
+          {
+            "name": "文本",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "指北针",
+            "type": "CIMMarkerNorthArrow"
+          },
+          {
+            "name": "指北针 1",
+            "type": "CIMMarkerNorthArrow"
+          },
+          {
+            "name": "指北针 2",
+            "type": "CIMMarkerNorthArrow"
+          },
+          {
+            "name": "指北针 3",
+            "type": "CIMMarkerNorthArrow"
+          },
+          {
+            "name": "文本 1",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "文本 2",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "文本 3",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "文本 4",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "比例尺",
+            "type": "CIMDoubleFillScaleBar"
+          },
+          {
+            "name": "比例尺 1",
+            "type": "CIMDoubleFillScaleBar"
+          },
+          {
+            "name": "比例尺 2",
+            "type": "CIMDoubleFillScaleBar"
+          },
+          {
+            "name": "比例尺 3",
+            "type": "CIMDoubleFillScaleBar"
+          },
+          {
+            "name": "省 组",
+            "type": "CIMGroupElement"
+          },
+          {
+            "name": "江苏省 组",
+            "type": "CIMGroupElement"
+          },
+          {
+            "name": "标题",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "省 组 1",
+            "type": "CIMGroupElement"
+          },
+          {
+            "name": "江苏省 组 1",
+            "type": "CIMGroupElement"
+          },
+          {
+            "name": "标题 1",
+            "type": "CIMGraphicElement"
+          },
+          {
+            "name": "省 组 2",
+            "type": "CIMGroupElement"
+          },
+          {
+            "name": "江苏省 组 2",
+            "type": "CIMGroupElement"
+          },
+          {
+            "name": "标题 2",
+            "type": "CIMGraphicElement"
+          }
+        ]
+      }
+    ],
+    "status": "source-layout-extracted-not-live-verified"
+  }
+]

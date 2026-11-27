@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "name": "Automatic ArcGIS Pro · Research maps",
+  "paper_mm": [
+    420,
+    297
+  ],
+  "fonts": {
+    "chinese": "SimSun",
+    "latin": "Times New Roman",
+    "labels_pt": 22,
+    "graticules_pt": 22,
+    "legend_pt": 22,
+    "legend_title_pt": 24,
+    "panel_title_pt": 26
+  },
+  "north_arrow": {
+    "style": "ArcGIS North Arrow 3",
+    "style_item": "ArcGIS 2D / 指北针 / ArcGIS 指北针 3 (黑色; ESRI; 正北; 布局)",
+    "marker_size_pt": 60,
+    "note": "Owner standard since 2026-10-19 (replaces North Arrow 17). Multi-panel figures: one shared arrow beside the legend."
+  },
+  "basemaps": [
+    "World Topographic Map - No Labels.lyrx",
+    "World Hillshade.lyrx"
+  ],
+  "hillshade_transparency_percent": 48,
+  "save_every_operations": 5,
+  "visible_hold_seconds": 0.7,
+  "rules": [
+    "Remove default basemaps from every new map",
+    "Add specified basemap first, then layers one at a time",
+    "One visible edit per operation",
+    "Keep paired regional frames at identical extent",
+    "Choose graticule spacing for region, do not copy Shaanxi coordinates",
+    "Keep labels large; adjust placement instead of shrinking",
+    "Place dynamic serviceLayerCredits outside page",
+    "No boilerplate basemap footer",
+    "Preserve original inputs",
+    "No Python GP after opening a live layout; use native layout operations",
+    "Save every five edits and at completion; leave Pro open",
+    "Validate actual frame.Map.URI, sources, renderer and view before reporting success",
+    "Do not invent DEM or land-cover year; report resampling and missing categories",
+    "Layout choice: the study-area templates (triple location/elevation/land-cover, inset, pair) are ONLY for study-area maps (研究区图). Ordinary figures of the user's own data use equal panels with shared extent, scale, classification and one legend: 1 dataset -> 1x1, 2 -> 1x2, 3 -> 2x2 with the legend in the spare cell (or 1x3 if larger), 4 -> 2x2, and so on (builtin_figure)."
+  ],
+  "default_projection": {
+    "name": "Asia_Lambert_Conformal_Conic",
+    "wkid": 102012
+  },
+  "resource_root": "(settings.json LibraryRoot; the installer sets it to the delivered resources folder)",
+  "basemap_combinations": [
+    {
+      "priority": 1,
+      "base": "底图/World Topographic Map - No Labels.lyrx",
+      "overlay": "底图/World Hillshade.lyrx"
+    },
+    {
+      "priority": 2,
+      "base": "底图/World_Terrain_Base.lyrx",
+      "overlay": "底图/World Hillshade.lyrx"
+    }
+  ],
+  "preprocessing": {
+    "sequence": [
+      "inspect_source_metadata",
+      "select_administrative_area",
+      "project_to_common_crs",
+      "clip_dem_and_landcover",
+      "validate",
+      "symbolize"
+    ],
+    "dem_resampling": "BILINEAR",
+    "landcover_resampling": "NEAREST",
+    "clip_geometry": true,
+    "preserve_sources": true
+  },
+  "output": {
+    "new_folder_per_task": true,
+    "default_root": "%USERPROFILE%\\Documents\\Automatic_arcgispro_projects",
+    "subdirectories": [
+      "vectors",
+      "rasters",
+      "processing",
+      "evidence",
+      "layout-elements"
+    ],
+    "keep_project_gdb_toolbox_together": true
+  },
+  "default_palettes": {
+    "source": "Accepted Shaanxi recording; user reaffirmed 2026-10-17",
+    "user_override_allowed": true,
+    "dem": {
+      "colors_rgb": [
+        [
+          76,
+          115,
+          0
+        ],
+        [
+          166,
+          205,
+          97
+        ],
+        [
+          239,
+          241,
+          145
+        ],
+        [
+          221,
+          172,
+          82
+        ],
+        [
+          160,
+          88,
+          0
+        ]
+      ],
+      "breaks": "Derive five classes from current region; do not copy Shaanxi thresholds"
+    },
+    "clcd": {
+      "1": {
+        "label": "Cropland",
+        "rgb": [
+          253,
+          238,
+          193
+        ]
+      },
+      "2": {
+        "label": "Forest",
+        "rgb": [
+          92,
+          137,
+          68
+        ]
+      },
+      "3": {
+        "label": "Shrub",
+        "rgb": [
+          50,
+          159,
+          46
+        ]
+      },
+      "4": {
+        "label": "Grassland",
+        "rgb": [
+          169,
+          208,
+          121
+        ]
+      },
+      "5": {
+        "label": "Water",
+        "rgb": [
+          28,
+          103,
+          178
+        ]
+      },
+      "6": {
+        "label": "Ice",
+        "rgb": [
+          94,
+          121,
+          253
+        ]
+      },
+      "7": {
+        "label": "Barren",
+        "rgb": [
+          204,
+          186,
+          162
+        ]
+      },
+      "8": {
+        "label": "Impervious",
+        "rgb": [
+          227,
+          66,
+          145
+        ]
+      },
+      "9": {
+        "label": "Wetland",
+        "rgb": [
+          55,
+          160,
+          153
+        ]
+      }
+    }
+  }
+}

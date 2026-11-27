@@ -1,0 +1,4618 @@
+{
+  "type": "CIMLayout",
+  "name": "布局",
+  "uRI": "CIMPATH=__/__2.json",
+  "sourceModifiedTime": {
+    "type": "TimeInstant"
+  },
+  "useSourceMetadata": true,
+  "elements": [
+    {
+      "type": "CIMMapFrame",
+      "anchor": "BottomLeftCorner",
+      "name": "地图框",
+      "visible": true,
+      "rotationCenter": {
+        "x": 59.23515263644765,
+        "y": 36.568640148011085
+      },
+      "customProperties": [
+        {
+          "type": "CIMStringMap",
+          "key": "SuppressCredits",
+          "value": "true"
+        }
+      ],
+      "expanded": true,
+      "frame": {
+        "rings": [
+          [
+            [
+              59.23515263644765,
+              272.9048103607771
+            ],
+            [
+              378.6818686401482,
+              272.9048103607771
+            ],
+            [
+              378.6818686401482,
+              36.568640148011085
+            ],
+            [
+              59.23515263644765,
+              36.568640148011085
+            ],
+            [
+              59.23515263644765,
+              272.9048103607771
+            ]
+          ]
+        ]
+      },
+      "graphicFrame": {
+        "type": "CIMGraphicFrame",
+        "borderSymbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMLineSymbol",
+            "symbolLayers": [
+              {
+                "type": "CIMSolidStroke",
+                "enable": true,
+                "capStyle": "Round",
+                "joinStyle": "Miter",
+                "lineStyle3D": "Strip",
+                "miterLimit": 10,
+                "width": 1,
+                "height3D": 1,
+                "anchor3D": "Center",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    100
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "shadowSymbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMPolygonSymbol",
+            "angleAlignment": "Map"
+          }
+        },
+        "shadowOffsetX": 10,
+        "shadowOffsetY": -10
+      },
+      "autoCamera": {
+        "type": "CIMAutoCamera",
+        "autoCameraType": "Extent",
+        "marginType": "Percent",
+        "source": "None"
+      },
+      "uRI": "CIMPATH=__/__.json",
+      "view": {
+        "type": "CIMMapView",
+        "viewableObjectPath": "CIMPATH=__/__.json",
+        "viewingMode": "Map",
+        "camera": {
+          "type": "CIMViewCamera",
+          "pitch": -90,
+          "scale": 22098725.00000001,
+          "x": 11622828.00635916,
+          "y": 4545322.071333632,
+          "z": "NaN",
+          "viewportHeight": 5222728.033085111,
+          "viewportWidth": 7059365.129118881
+        },
+        "verticalExaggerationScaleFactor": 1,
+        "timeDisplay": {
+          "type": "CIMMapTimeDisplay",
+          "defaultTimeIntervalUnits": "esriTimeUnitsUnknown",
+          "timeRelation": "esriTimeRelationOverlaps"
+        },
+        "floorFilterSettings": {
+          "type": "CIMFloorFilterSettings",
+          "enabled": true,
+          "longNames": true,
+          "floorVisibilityMode": "BelowSelected"
+        },
+        "sceneDrawingMode": "Perspective",
+        "fieldOfView": 55,
+        "pauseAnimatedSymbols": true,
+        "colorVisionDeficiencyMode": "None"
+      },
+      "grids": [
+        {
+          "type": "CIMGraticule",
+          "name": "黑色水平标注经纬网",
+          "isVisible": true,
+          "neatlineSymbol": {
+            "type": "CIMSymbolReference",
+            "symbol": {
+              "type": "CIMLineSymbol",
+              "symbolLayers": [
+                {
+                  "type": "CIMSolidStroke",
+                  "enable": true,
+                  "capStyle": "Round",
+                  "joinStyle": "Round",
+                  "lineStyle3D": "Strip",
+                  "miterLimit": 10,
+                  "width": 0.5,
+                  "height3D": 1,
+                  "anchor3D": "Center",
+                  "color": {
+                    "type": "CIMRGBColor",
+                    "values": [
+                      0,
+                      0,
+                      0,
+                      100
+                    ]
+                  }
+                }
+              ]
+            },
+            "symbolName": "Symbol_2"
+          },
+          "maxInteriorAngle": 150,
+          "edgeMinimumLength": 25,
+          "geographicCoordinateSystem": {
+            "wkid": 4326,
+            "latestWkid": 4326,
+            "xyTolerance": 8.983152841195215e-09,
+            "zTolerance": 0.001,
+            "mTolerance": 0.001,
+            "falseX": -400,
+            "falseY": -400,
+            "xyUnits": 999999999.9999999,
+            "falseZ": -100000,
+            "zUnits": 10000,
+            "falseM": -100000,
+            "mUnits": 10000
+          },
+          "gridLines": [
+            {
+              "type": "CIMGridLine",
+              "name": "Gridlines",
+              "elementType": "Line",
+              "gridLineOrientation": "EastWest",
+              "symbol": {
+                "type": "CIMSymbolReference",
+                "symbol": {
+                  "type": "CIMLineSymbol",
+                  "symbolLayers": [
+                    {
+                      "type": "CIMSolidStroke",
+                      "enable": true,
+                      "capStyle": "Round",
+                      "joinStyle": "Round",
+                      "lineStyle3D": "Strip",
+                      "miterLimit": 10,
+                      "width": 0.5,
+                      "height3D": 1,
+                      "anchor3D": "Center",
+                      "color": {
+                        "type": "CIMRGBColor",
+                        "values": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ]
+                      }
+                    }
+                  ]
+                },
+                "symbolName": "Symbol_3"
+              },
+              "pattern": {
+                "type": "CIMGridPattern",
+                "interval": 5,
+                "stop": 1
+              }
+            },
+            {
+              "type": "CIMGridLine",
+              "name": "Gridlines",
+              "elementType": "Line",
+              "gridLineOrientation": "NorthSouth",
+              "symbol": {
+                "type": "CIMSymbolReference",
+                "symbol": {
+                  "type": "CIMLineSymbol",
+                  "symbolLayers": [
+                    {
+                      "type": "CIMSolidStroke",
+                      "enable": true,
+                      "capStyle": "Round",
+                      "joinStyle": "Round",
+                      "lineStyle3D": "Strip",
+                      "miterLimit": 10,
+                      "width": 0.5,
+                      "height3D": 1,
+                      "anchor3D": "Center",
+                      "color": {
+                        "type": "CIMRGBColor",
+                        "values": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ]
+                      }
+                    }
+                  ]
+                },
+                "symbolName": "Symbol_3"
+              },
+              "pattern": {
+                "type": "CIMGridPattern",
+                "interval": 5,
+                "stop": 1
+              }
+            },
+            {
+              "type": "CIMGridLine",
+              "name": "刻度",
+              "elementType": "Tick",
+              "gridLineOrientation": "EastWest",
+              "pattern": {
+                "type": "CIMGridPattern",
+                "interval": 10,
+                "stop": 1
+              },
+              "fromTick": {
+                "type": "CIMExteriorTick",
+                "length": 1.7638888888888888,
+                "isVisible": true,
+                "symbol": {
+                  "type": "CIMSymbolReference",
+                  "symbol": {
+                    "type": "CIMLineSymbol",
+                    "symbolLayers": [
+                      {
+                        "type": "CIMSolidStroke",
+                        "enable": true,
+                        "capStyle": "Round",
+                        "joinStyle": "Round",
+                        "lineStyle3D": "Strip",
+                        "miterLimit": 10,
+                        "width": 0.5,
+                        "height3D": 1,
+                        "anchor3D": "Center",
+                        "color": {
+                          "type": "CIMRGBColor",
+                          "values": [
+                            0,
+                            0,
+                            0,
+                            100
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "symbolName": "Symbol_5"
+                }
+              },
+              "toTick": {
+                "type": "CIMExteriorTick",
+                "length": 1.7638888888888888,
+                "isVisible": true,
+                "symbol": {
+                  "type": "CIMSymbolReference",
+                  "symbol": {
+                    "type": "CIMLineSymbol",
+                    "symbolLayers": [
+                      {
+                        "type": "CIMSolidStroke",
+                        "enable": true,
+                        "capStyle": "Round",
+                        "joinStyle": "Round",
+                        "lineStyle3D": "Strip",
+                        "miterLimit": 10,
+                        "width": 0.5,
+                        "height3D": 1,
+                        "anchor3D": "Center",
+                        "color": {
+                          "type": "CIMRGBColor",
+                          "values": [
+                            0,
+                            0,
+                            0,
+                            100
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "symbolName": "Symbol_5"
+                }
+              }
+            },
+            {
+              "type": "CIMGridLine",
+              "name": "刻度",
+              "elementType": "Tick",
+              "gridLineOrientation": "NorthSouth",
+              "pattern": {
+                "type": "CIMGridPattern",
+                "interval": 15,
+                "stop": 1
+              },
+              "fromTick": {
+                "type": "CIMExteriorTick",
+                "length": 1.7638888888888888,
+                "isVisible": true,
+                "symbol": {
+                  "type": "CIMSymbolReference",
+                  "symbol": {
+                    "type": "CIMLineSymbol",
+                    "symbolLayers": [
+                      {
+                        "type": "CIMSolidStroke",
+                        "enable": true,
+                        "capStyle": "Round",
+                        "joinStyle": "Round",
+                        "lineStyle3D": "Strip",
+                        "miterLimit": 10,
+                        "width": 0.5,
+                        "height3D": 1,
+                        "anchor3D": "Center",
+                        "color": {
+                          "type": "CIMRGBColor",
+                          "values": [
+                            0,
+                            0,
+                            0,
+                            100
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "symbolName": "Symbol_6"
+                }
+              },
+              "toTick": {
+                "type": "CIMExteriorTick",
+                "length": 1.7638888888888888,
+                "isVisible": true,
+                "symbol": {
+                  "type": "CIMSymbolReference",
+                  "symbol": {
+                    "type": "CIMLineSymbol",
+                    "symbolLayers": [
+                      {
+                        "type": "CIMSolidStroke",
+                        "enable": true,
+                        "capStyle": "Round",
+                        "joinStyle": "Round",
+                        "lineStyle3D": "Strip",
+                        "miterLimit": 10,
+                        "width": 0.5,
+                        "height3D": 1,
+                        "anchor3D": "Center",
+                        "color": {
+                          "type": "CIMRGBColor",
+                          "values": [
+                            0,
+                            0,
+                            0,
+                            100
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "symbolName": "Symbol_6"
+                }
+              }
+            },
+            {
+              "type": "CIMGridLine",
+              "name": "刻度 1",
+              "elementType": "Tick",
+              "gridLineOrientation": "EastWest",
+              "pattern": {
+                "type": "CIMGridPattern",
+                "interval": 10,
+                "stop": 1
+              },
+              "fromTick": {
+                "type": "CIMExteriorTick",
+                "length": 0.7055555555555555,
+                "isVisible": true,
+                "symbol": {
+                  "type": "CIMSymbolReference",
+                  "symbol": {
+                    "type": "CIMLineSymbol",
+                    "symbolLayers": [
+                      {
+                        "type": "CIMSolidStroke",
+                        "enable": true,
+                        "capStyle": "Round",
+                        "joinStyle": "Round",
+                        "lineStyle3D": "Strip",
+                        "miterLimit": 10,
+                        "width": 0.3,
+                        "height3D": 1,
+                        "anchor3D": "Center",
+                        "color": {
+                          "type": "CIMRGBColor",
+                          "values": [
+                            0,
+                            0,
+                            0,
+                            100
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "symbolName": "Symbol_7"
+                }
+              },
+              "toTick": {
+                "type": "CIMExteriorTick",
+                "length": 0.7055555555555555,
+                "isVisible": true,
+                "symbol": {
+                  "type": "CIMSymbolReference",
+                  "symbol": {
+                    "type": "CIMLineSymbol",
+                    "symbolLayers": [
+                      {
+                        "type": "CIMSolidStroke",
+                        "enable": true,
+                        "capStyle": "Round",
+                        "joinStyle": "Round",
+                        "lineStyle3D": "Strip",
+                        "miterLimit": 10,
+                        "width": 0.3,
+                        "height3D": 1,
+                        "anchor3D": "Center",
+                        "color": {
+                          "type": "CIMRGBColor",
+                          "values": [
+                            0,
+                            0,
+                            0,
+                            100
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "symbolName": "Symbol_7"
+                }
+              }
+            },
+            {
+              "type": "CIMGridLine",
+              "name": "刻度 1",
+              "elementType": "Tick",
+              "gridLineOrientation": "NorthSouth",
+              "pattern": {
+                "type": "CIMGridPattern",
+                "interval": 15,
+                "stop": 1
+              },
+              "fromTick": {
+                "type": "CIMExteriorTick",
+                "length": 0.7055555555555555,
+                "isVisible": true,
+                "symbol": {
+                  "type": "CIMSymbolReference",
+                  "symbol": {
+                    "type": "CIMLineSymbol",
+                    "symbolLayers": [
+                      {
+                        "type": "CIMSolidStroke",
+                        "enable": true,
+                        "capStyle": "Round",
+                        "joinStyle": "Round",
+                        "lineStyle3D": "Strip",
+                        "miterLimit": 10,
+                        "width": 0.3,
+                        "height3D": 1,
+                        "anchor3D": "Center",
+                        "color": {
+                          "type": "CIMRGBColor",
+                          "values": [
+                            0,
+                            0,
+                            0,
+                            100
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "symbolName": "Symbol_8"
+                }
+              },
+              "toTick": {
+                "type": "CIMExteriorTick",
+                "length": 0.7055555555555555,
+                "isVisible": true,
+                "symbol": {
+                  "type": "CIMSymbolReference",
+                  "symbol": {
+                    "type": "CIMLineSymbol",
+                    "symbolLayers": [
+                      {
+                        "type": "CIMSolidStroke",
+                        "enable": true,
+                        "capStyle": "Round",
+                        "joinStyle": "Round",
+                        "lineStyle3D": "Strip",
+                        "miterLimit": 10,
+                        "width": 0.3,
+                        "height3D": 1,
+                        "anchor3D": "Center",
+                        "color": {
+                          "type": "CIMRGBColor",
+                          "values": [
+                            0,
+                            0,
+                            0,
+                            100
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "symbolName": "Symbol_8"
+                }
+              }
+            },
+            {
+              "type": "CIMGridLine",
+              "name": "标注",
+              "elementType": "Label",
+              "gridLineOrientation": "EastWest",
+              "pattern": {
+                "type": "CIMGridPattern",
+                "interval": 10,
+                "stop": 1
+              },
+              "fromTick": {
+                "type": "CIMExteriorTick",
+                "length": 1.7638888888888888,
+                "isVisible": false,
+                "gridEndpoint": {
+                  "type": "CIMGridEndpoint",
+                  "gridLabelTemplate": {
+                    "type": "CIMSimpleGridLabelTemplate",
+                    "dynamicStringTemplate": "<dyn type=\"grid\" units=\"dms\" decimalPlaces=\"0\" showDirections=\"True\" showZeroMinutes=\"False\" showZeroSeconds=\"False\"/>",
+                    "symbol": {
+                      "type": "CIMSymbolReference",
+                      "symbol": {
+                        "type": "CIMTextSymbol",
+                        "angle": 90,
+                        "blockProgression": "TTB",
+                        "depth3D": 1,
+                        "extrapolateBaselines": true,
+                        "fontEffects": "Normal",
+                        "fontEncoding": "Unicode",
+                        "fontFamilyName": "Times New Roman",
+                        "fontStyleName": "Regular",
+                        "fontType": "TTOpenType",
+                        "haloSize": 1,
+                        "height": 18,
+                        "hinting": "Default",
+                        "horizontalAlignment": "Left",
+                        "kerning": true,
+                        "letterWidth": 100,
+                        "ligatures": true,
+                        "lineGapType": "ExtraLeading",
+                        "symbol": {
+                          "type": "CIMPolygonSymbol",
+                          "symbolLayers": [
+                            {
+                              "type": "CIMSolidFill",
+                              "enable": true,
+                              "color": {
+                                "type": "CIMRGBColor",
+                                "values": [
+                                  0,
+                                  0,
+                                  0,
+                                  100
+                                ]
+                              }
+                            }
+                          ],
+                          "angleAlignment": "Map"
+                        },
+                        "symbol3DProperties": {
+                          "type": "CIM3DSymbolProperties",
+                          "dominantSizeAxis3D": "Z",
+                          "rotationOrder3D": "YXZ",
+                          "scaleZ": 1,
+                          "scaleY": 1
+                        },
+                        "textCase": "Normal",
+                        "textDirection": "LTR",
+                        "verticalAlignment": "Bottom",
+                        "verticalGlyphOrientation": "Right",
+                        "wordSpacing": 100,
+                        "billboardMode3D": "FaceNearPlane"
+                      }
+                    }
+                  },
+                  "offset": 2.1166666666666663,
+                  "position": 2,
+                  "lineSelection": 7,
+                  "edgeVisibilityFilter": "All"
+                }
+              },
+              "toTick": {
+                "type": "CIMExteriorTick",
+                "length": 1.7638888888888888,
+                "isVisible": false,
+                "gridEndpoint": {
+                  "type": "CIMGridEndpoint",
+                  "gridLabelTemplate": {
+                    "type": "CIMSimpleGridLabelTemplate",
+                    "dynamicStringTemplate": "<dyn type=\"grid\" units=\"dms\" decimalPlaces=\"0\" showDirections=\"True\" showZeroMinutes=\"False\" showZeroSeconds=\"False\"/>",
+                    "symbol": {
+                      "type": "CIMSymbolReference",
+                      "symbol": {
+                        "type": "CIMTextSymbol",
+                        "angle": 90,
+                        "blockProgression": "TTB",
+                        "depth3D": 1,
+                        "extrapolateBaselines": true,
+                        "fontEffects": "Normal",
+                        "fontEncoding": "Unicode",
+                        "fontFamilyName": "Times New Roman",
+                        "fontStyleName": "Regular",
+                        "fontType": "TTOpenType",
+                        "haloSize": 1,
+                        "height": 18,
+                        "hinting": "Default",
+                        "horizontalAlignment": "Left",
+                        "kerning": true,
+                        "letterWidth": 100,
+                        "ligatures": true,
+                        "lineGapType": "ExtraLeading",
+                        "symbol": {
+                          "type": "CIMPolygonSymbol",
+                          "symbolLayers": [
+                            {
+                              "type": "CIMSolidFill",
+                              "enable": true,
+                              "color": {
+                                "type": "CIMRGBColor",
+                                "values": [
+                                  0,
+                                  0,
+                                  0,
+                                  100
+                                ]
+                              }
+                            }
+                          ],
+                          "angleAlignment": "Map"
+                        },
+                        "symbol3DProperties": {
+                          "type": "CIM3DSymbolProperties",
+                          "dominantSizeAxis3D": "Z",
+                          "rotationOrder3D": "YXZ",
+                          "scaleZ": 1,
+                          "scaleY": 1
+                        },
+                        "textCase": "Normal",
+                        "textDirection": "LTR",
+                        "verticalAlignment": "Bottom",
+                        "verticalGlyphOrientation": "Right",
+                        "wordSpacing": 100,
+                        "billboardMode3D": "FaceNearPlane"
+                      }
+                    }
+                  },
+                  "offset": 2.1166666666666663,
+                  "position": 2,
+                  "lineSelection": 7,
+                  "edgeVisibilityFilter": "All"
+                }
+              }
+            },
+            {
+              "type": "CIMGridLine",
+              "name": "标注",
+              "elementType": "Label",
+              "gridLineOrientation": "NorthSouth",
+              "pattern": {
+                "type": "CIMGridPattern",
+                "interval": 15,
+                "stop": 1
+              },
+              "fromTick": {
+                "type": "CIMExteriorTick",
+                "length": 1.7638888888888888,
+                "isVisible": false,
+                "gridEndpoint": {
+                  "type": "CIMGridEndpoint",
+                  "gridLabelTemplate": {
+                    "type": "CIMSimpleGridLabelTemplate",
+                    "dynamicStringTemplate": "<dyn type=\"grid\" units=\"dms\" decimalPlaces=\"0\" showDirections=\"True\" showZeroMinutes=\"False\" showZeroSeconds=\"False\"/>",
+                    "symbol": {
+                      "type": "CIMSymbolReference",
+                      "symbol": {
+                        "type": "CIMTextSymbol",
+                        "blockProgression": "TTB",
+                        "depth3D": 1,
+                        "extrapolateBaselines": true,
+                        "fontEffects": "Normal",
+                        "fontEncoding": "Unicode",
+                        "fontFamilyName": "Times New Roman",
+                        "fontStyleName": "Regular",
+                        "fontType": "TTOpenType",
+                        "haloSize": 1,
+                        "height": 18,
+                        "hinting": "Default",
+                        "horizontalAlignment": "Left",
+                        "kerning": true,
+                        "letterWidth": 100,
+                        "ligatures": true,
+                        "lineGapType": "ExtraLeading",
+                        "symbol": {
+                          "type": "CIMPolygonSymbol",
+                          "symbolLayers": [
+                            {
+                              "type": "CIMSolidFill",
+                              "enable": true,
+                              "color": {
+                                "type": "CIMRGBColor",
+                                "values": [
+                                  0,
+                                  0,
+                                  0,
+                                  100
+                                ]
+                              }
+                            }
+                          ],
+                          "angleAlignment": "Map"
+                        },
+                        "symbol3DProperties": {
+                          "type": "CIM3DSymbolProperties",
+                          "dominantSizeAxis3D": "Z",
+                          "rotationOrder3D": "YXZ",
+                          "scaleZ": 1,
+                          "scaleY": 1
+                        },
+                        "textCase": "Normal",
+                        "textDirection": "LTR",
+                        "verticalAlignment": "Bottom",
+                        "verticalGlyphOrientation": "Right",
+                        "wordSpacing": 100,
+                        "billboardMode3D": "FaceNearPlane"
+                      }
+                    }
+                  },
+                  "offset": 2.1166666666666663,
+                  "position": 2,
+                  "lineSelection": 7,
+                  "edgeVisibilityFilter": "All"
+                }
+              },
+              "toTick": {
+                "type": "CIMExteriorTick",
+                "length": 1.7638888888888888,
+                "isVisible": false,
+                "gridEndpoint": {
+                  "type": "CIMGridEndpoint",
+                  "gridLabelTemplate": {
+                    "type": "CIMSimpleGridLabelTemplate",
+                    "dynamicStringTemplate": "<dyn type=\"grid\" units=\"dms\" decimalPlaces=\"0\" showDirections=\"True\" showZeroMinutes=\"False\" showZeroSeconds=\"False\"/>",
+                    "symbol": {
+                      "type": "CIMSymbolReference",
+                      "symbol": {
+                        "type": "CIMTextSymbol",
+                        "blockProgression": "TTB",
+                        "depth3D": 1,
+                        "extrapolateBaselines": true,
+                        "fontEffects": "Normal",
+                        "fontEncoding": "Unicode",
+                        "fontFamilyName": "Times New Roman",
+                        "fontStyleName": "Regular",
+                        "fontType": "TTOpenType",
+                        "haloSize": 1,
+                        "height": 18,
+                        "hinting": "Default",
+                        "horizontalAlignment": "Left",
+                        "kerning": true,
+                        "letterWidth": 100,
+                        "ligatures": true,
+                        "lineGapType": "ExtraLeading",
+                        "symbol": {
+                          "type": "CIMPolygonSymbol",
+                          "symbolLayers": [
+                            {
+                              "type": "CIMSolidFill",
+                              "enable": true,
+                              "color": {
+                                "type": "CIMRGBColor",
+                                "values": [
+                                  0,
+                                  0,
+                                  0,
+                                  100
+                                ]
+                              }
+                            }
+                          ],
+                          "angleAlignment": "Map"
+                        },
+                        "symbol3DProperties": {
+                          "type": "CIM3DSymbolProperties",
+                          "dominantSizeAxis3D": "Z",
+                          "rotationOrder3D": "YXZ",
+                          "scaleZ": 1,
+                          "scaleY": 1
+                        },
+                        "textCase": "Normal",
+                        "textDirection": "LTR",
+                        "verticalAlignment": "Bottom",
+                        "verticalGlyphOrientation": "Right",
+                        "wordSpacing": 100,
+                        "billboardMode3D": "FaceNearPlane"
+                      }
+                    }
+                  },
+                  "offset": 2.1166666666666663,
+                  "position": 2,
+                  "lineSelection": 7,
+                  "edgeVisibilityFilter": "All"
+                }
+              }
+            }
+          ],
+          "useMapClipShape": true
+        }
+      ],
+      "useMapBackgroundColor": true,
+      "extentIndicatorsExpanded": true,
+      "mapGridsExpanded": true
+    },
+    {
+      "type": "CIMGraphicElement",
+      "anchor": "TopLeftCorner",
+      "name": "文本",
+      "visible": true,
+      "rotationCenter": {
+        "x": 430.9659574468085,
+        "y": 136.60351526364474
+      },
+      "graphic": {
+        "type": "CIMParagraphTextGraphic",
+        "symbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMTextSymbol",
+            "blockProgression": "TTB",
+            "depth3D": 1,
+            "extrapolateBaselines": true,
+            "fontEffects": "Normal",
+            "fontEncoding": "Unicode",
+            "fontFamilyName": "SimSun",
+            "fontStyleName": "Regular",
+            "fontType": "Unspecified",
+            "haloSize": 1,
+            "height": 10,
+            "hinting": "Default",
+            "horizontalAlignment": "Left",
+            "kerning": true,
+            "letterWidth": 100,
+            "ligatures": true,
+            "lineGapType": "ExtraLeading",
+            "symbol": {
+              "type": "CIMPolygonSymbol",
+              "symbolLayers": [
+                {
+                  "type": "CIMSolidFill",
+                  "enable": true,
+                  "color": {
+                    "type": "CIMRGBColor",
+                    "values": [
+                      0,
+                      0,
+                      0,
+                      100
+                    ]
+                  }
+                }
+              ],
+              "angleAlignment": "Map"
+            },
+            "textCase": "Normal",
+            "textDirection": "LTR",
+            "verticalAlignment": "Bottom",
+            "verticalGlyphOrientation": "Right",
+            "wordSpacing": 100,
+            "billboardMode3D": "FaceNearPlane"
+          }
+        },
+        "blendingMode": "Alpha",
+        "attributes": {
+          "type": "PropertySet",
+          "propertySetItems": [
+            "ShowOverflow",
+            true,
+            "SupportsHyperlinks",
+            true
+          ]
+        },
+        "placement": "Unspecified",
+        "text": "<dyn type=\"layout\" name=\"布局\" property=\"serviceLayerCredits\"/>",
+        "shape": {
+          "rings": [
+            [
+              [
+                430.9659574468085,
+                136.60351526364474
+              ],
+              [
+                464.81461609620715,
+                136.60351526364474
+              ],
+              [
+                464.81461609620715,
+                114.23922294172061
+              ],
+              [
+                430.9659574468085,
+                114.23922294172061
+              ],
+              [
+                430.9659574468085,
+                136.60351526364474
+              ]
+            ]
+          ]
+        },
+        "frame": {
+          "type": "CIMGraphicFrame",
+          "backgroundSymbol": {
+            "type": "CIMSymbolReference",
+            "symbol": {
+              "type": "CIMPolygonSymbol",
+              "angleAlignment": "Map"
+            }
+          },
+          "borderSymbol": {
+            "type": "CIMSymbolReference",
+            "symbol": {
+              "type": "CIMLineSymbol",
+              "symbolLayers": [
+                {
+                  "type": "CIMSolidStroke",
+                  "enable": true,
+                  "capStyle": "Round",
+                  "joinStyle": "Miter",
+                  "lineStyle3D": "Strip",
+                  "miterLimit": 10,
+                  "width": 1,
+                  "height3D": 1,
+                  "anchor3D": "Center",
+                  "color": {
+                    "type": "CIMRGBColor",
+                    "values": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          "shadowSymbol": {
+            "type": "CIMSymbolReference",
+            "symbol": {
+              "type": "CIMPolygonSymbol",
+              "angleAlignment": "Map"
+            }
+          },
+          "shadowOffsetX": 10,
+          "shadowOffsetY": -10
+        },
+        "columnCount": 1,
+        "columnGap": 5
+      }
+    },
+    {
+      "type": "CIMMapFrame",
+      "anchor": "BottomLeftCorner",
+      "name": "地图框 1",
+      "visible": true,
+      "rotationCenter": {
+        "x": 334.8599444958372,
+        "y": 36.56864014801101
+      },
+      "customProperties": [
+        {
+          "type": "CIMStringMap",
+          "key": "SuppressCredits",
+          "value": "true"
+        }
+      ],
+      "frame": {
+        "rings": [
+          [
+            [
+              334.8599444958372,
+              96.10601295097132
+            ],
+            [
+              378.6818686401482,
+              96.10601295097132
+            ],
+            [
+              378.6818686401482,
+              36.56864014801101
+            ],
+            [
+              334.8599444958372,
+              36.56864014801101
+            ],
+            [
+              334.8599444958372,
+              96.10601295097132
+            ]
+          ]
+        ]
+      },
+      "graphicFrame": {
+        "type": "CIMGraphicFrame",
+        "borderSymbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMLineSymbol",
+            "symbolLayers": [
+              {
+                "type": "CIMSolidStroke",
+                "enable": true,
+                "capStyle": "Round",
+                "joinStyle": "Miter",
+                "lineStyle3D": "Strip",
+                "miterLimit": 10,
+                "width": 1,
+                "height3D": 1,
+                "anchor3D": "Center",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    100
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "shadowSymbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMPolygonSymbol",
+            "angleAlignment": "Map"
+          }
+        },
+        "shadowOffsetX": 10,
+        "shadowOffsetY": -10
+      },
+      "autoCamera": {
+        "type": "CIMAutoCamera",
+        "autoCameraType": "Extent",
+        "marginType": "Percent",
+        "source": "None"
+      },
+      "uRI": "CIMPATH=__2/__2.json",
+      "view": {
+        "type": "CIMMapView",
+        "viewableObjectPath": "CIMPATH=__2/__2.json",
+        "viewingMode": "Map",
+        "camera": {
+          "type": "CIMViewCamera",
+          "pitch": -90,
+          "scale": 41136362.48709064,
+          "x": 12727704.26361485,
+          "y": 1515630.9944727314,
+          "z": "NaN",
+          "viewportHeight": 2449150.9491516263,
+          "viewportWidth": 1902132.463046698
+        },
+        "verticalExaggerationScaleFactor": 1,
+        "timeDisplay": {
+          "type": "CIMMapTimeDisplay",
+          "defaultTimeIntervalUnits": "esriTimeUnitsUnknown",
+          "timeRelation": "esriTimeRelationOverlaps"
+        },
+        "floorFilterSettings": {
+          "type": "CIMFloorFilterSettings",
+          "enabled": true,
+          "longNames": true,
+          "floorVisibilityMode": "BelowSelected"
+        },
+        "sceneDrawingMode": "Perspective",
+        "fieldOfView": 55,
+        "pauseAnimatedSymbols": true,
+        "colorVisionDeficiencyMode": "None"
+      },
+      "useMapBackgroundColor": true,
+      "extentIndicatorsExpanded": true,
+      "mapGridsExpanded": true
+    },
+    {
+      "type": "CIMGraphicElement",
+      "anchor": "BottomLeftCorner",
+      "name": "矩形",
+      "visible": true,
+      "rotationCenter": {
+        "x": 59.23515263644765,
+        "y": 36.56864014801101
+      },
+      "graphic": {
+        "type": "CIMPolygonGraphic",
+        "symbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMPolygonSymbol",
+            "symbolLayers": [
+              {
+                "type": "CIMSolidStroke",
+                "enable": true,
+                "capStyle": "Round",
+                "joinStyle": "Round",
+                "lineStyle3D": "Strip",
+                "miterLimit": 10,
+                "width": 1,
+                "height3D": 1,
+                "anchor3D": "Center",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMSolidFill",
+                "enable": true,
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    255,
+                    255,
+                    255,
+                    100
+                  ]
+                }
+              }
+            ],
+            "angleAlignment": "Map"
+          }
+        },
+        "blendingMode": "Alpha",
+        "placement": "Unspecified",
+        "polygon": {
+          "rings": [
+            [
+              [
+                59.23515263644765,
+                86.13274745605926
+              ],
+              [
+                167.85839955596714,
+                86.13274745605926
+              ],
+              [
+                167.85839955596714,
+                36.56864014801101
+              ],
+              [
+                59.23515263644765,
+                36.56864014801101
+              ],
+              [
+                59.23515263644765,
+                86.13274745605926
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "type": "CIMMarkerNorthArrow",
+      "anchor": "CenterPoint",
+      "name": "指北针",
+      "visible": true,
+      "rotationCenter": {
+        "x": 364.3410913776134,
+        "y": 258.886755880851
+      },
+      "lockedAspectRatio": true,
+      "frame": {
+        "rings": [
+          [
+            [
+              351.50990866253517,
+              245.7401786375578
+            ],
+            [
+              351.50990866253517,
+              272.0333331241443
+            ],
+            [
+              377.1722740926916,
+              272.0333331241443
+            ],
+            [
+              377.1722740926916,
+              245.7401786375578
+            ],
+            [
+              351.50990866253517,
+              245.7401786375578
+            ]
+          ]
+        ]
+      },
+      "graphicFrame": {
+        "type": "CIMGraphicFrame",
+        "backgroundSymbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMPolygonSymbol",
+            "angleAlignment": "Map"
+          }
+        },
+        "borderSymbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMLineSymbol",
+            "symbolLayers": [
+              {
+                "type": "CIMSolidStroke",
+                "enable": true,
+                "capStyle": "Round",
+                "joinStyle": "Miter",
+                "lineStyle3D": "Strip",
+                "miterLimit": 10,
+                "width": 1,
+                "height3D": 1,
+                "anchor3D": "Center",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "shadowSymbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMPolygonSymbol",
+            "angleAlignment": "Map"
+          }
+        },
+        "shadowOffsetX": 10,
+        "shadowOffsetY": -10
+      },
+      "mapFrame": "地图框 1",
+      "pointSymbol": {
+        "type": "CIMSymbolReference",
+        "symbol": {
+          "type": "CIMPointSymbol",
+          "symbolLayers": [
+            {
+              "type": "CIMCharacterMarker",
+              "enable": true,
+              "anchorPoint": {
+                "x": 0,
+                "y": 0
+              },
+              "anchorPointUnits": "Absolute",
+              "dominantSizeAxis3D": "Y",
+              "size": 105.19682571520724,
+              "billboardMode3D": "FaceNearPlane",
+              "characterIndex": 181,
+              "fontFamilyName": "ESRI North",
+              "fontStyleName": "Regular",
+              "fontType": "Unspecified",
+              "scaleX": 1,
+              "symbol": {
+                "type": "CIMPolygonSymbol",
+                "symbolLayers": [
+                  {
+                    "type": "CIMSolidFill",
+                    "enable": true,
+                    "color": {
+                      "type": "CIMRGBColor",
+                      "values": [
+                        0,
+                        0,
+                        0,
+                        100
+                      ]
+                    }
+                  }
+                ],
+                "angleAlignment": "Map"
+              },
+              "scaleSymbolsProportionally": true,
+              "respectFrame": true
+            }
+          ],
+          "haloSize": 1,
+          "scaleX": 1,
+          "angleAlignment": "Display"
+        },
+        "symbolName": "Symbol_1140"
+      },
+      "northType": "TrueNorth"
+    },
+    {
+      "type": "CIMDoubleFillScaleBar",
+      "anchor": "BottomLeftCorner",
+      "name": "比例尺",
+      "visible": true,
+      "rotationCenter": {
+        "x": 178.9143385753931,
+        "y": 40.195282146160984
+      },
+      "customProperties": [
+        {
+          "type": "CIMStringMap",
+          "key": "PageUnits",
+          "value": "7"
+        }
+      ],
+      "expanded": true,
+      "frame": {
+        "rings": [
+          [
+            [
+              178.9143385753931,
+              40.195282146160984
+            ],
+            [
+              178.9143385753931,
+              52.83430395605682
+            ],
+            [
+              238.75393154486585,
+              52.83430395605682
+            ],
+            [
+              238.75393154486585,
+              40.195282146160984
+            ],
+            [
+              178.9143385753931,
+              40.195282146160984
+            ]
+          ]
+        ]
+      },
+      "graphicFrame": {
+        "type": "CIMGraphicFrame",
+        "backgroundSymbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMPolygonSymbol",
+            "angleAlignment": "Map"
+          }
+        },
+        "borderSymbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMLineSymbol",
+            "symbolLayers": [
+              {
+                "type": "CIMSolidStroke",
+                "enable": true,
+                "capStyle": "Round",
+                "joinStyle": "Miter",
+                "lineStyle3D": "Strip",
+                "miterLimit": 10,
+                "width": 1,
+                "height3D": 1,
+                "anchor3D": "Center",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "shadowSymbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMPolygonSymbol",
+            "angleAlignment": "Map"
+          }
+        },
+        "shadowOffsetX": 10,
+        "shadowOffsetY": -10
+      },
+      "mapFrame": "地图框 1",
+      "barHeight": 9,
+      "division": 500,
+      "divisions": 4,
+      "divisionsBeforeZero": 0,
+      "fittingStrategy": "AdjustDivision",
+      "labelFrequency": "MajorDivisions",
+      "labelGap": 3,
+      "labelPosition": "Above",
+      "labelSymbol": {
+        "type": "CIMSymbolReference",
+        "symbol": {
+          "type": "CIMTextSymbol",
+          "blockProgression": "TTB",
+          "compatibilityMode": true,
+          "depth3D": 1,
+          "drawSoftHyphen": true,
+          "extrapolateBaselines": true,
+          "fontEffects": "Normal",
+          "fontEncoding": "Unicode",
+          "fontFamilyName": "Times New Roman",
+          "fontStyleName": "Regular",
+          "fontType": "TTOpenType",
+          "haloSize": 1,
+          "height": 18,
+          "hinting": "Default",
+          "horizontalAlignment": "Center",
+          "kerning": true,
+          "letterWidth": 100,
+          "ligatures": false,
+          "lineGapType": "ExtraLeading",
+          "shadowColor": {
+            "type": "CIMRGBColor",
+            "values": [
+              0,
+              0,
+              0,
+              100
+            ]
+          },
+          "symbol": {
+            "type": "CIMPolygonSymbol",
+            "symbolLayers": [
+              {
+                "type": "CIMSolidFill",
+                "enable": true,
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    100
+                  ]
+                }
+              }
+            ],
+            "angleAlignment": "Map"
+          },
+          "symbol3DProperties": {
+            "type": "CIM3DSymbolProperties",
+            "dominantSizeAxis3D": "Z",
+            "rotationOrder3D": "YXZ",
+            "scaleZ": 1,
+            "scaleY": 1
+          },
+          "textCase": "Normal",
+          "textDirection": "LTR",
+          "verticalAlignment": "Baseline",
+          "verticalGlyphOrientation": "Right",
+          "wordSpacing": 100,
+          "billboardMode3D": "FaceNearPlane"
+        },
+        "symbolName": "Symbol_1243"
+      },
+      "numberFormat": {
+        "type": "CIMNumericFormat",
+        "alignmentOption": "esriAlignLeft",
+        "alignmentWidth": 12,
+        "roundingOption": "esriRoundNumberOfDecimals",
+        "roundingValue": 2,
+        "useSeparator": true
+      },
+      "subdivisions": 4,
+      "unitLabel": "km",
+      "unitLabelGap": 3,
+      "unitLabelPosition": "AfterBar",
+      "unitLabelSymbol": {
+        "type": "CIMSymbolReference",
+        "symbol": {
+          "type": "CIMTextSymbol",
+          "blockProgression": "TTB",
+          "compatibilityMode": true,
+          "depth3D": 1,
+          "drawSoftHyphen": true,
+          "extrapolateBaselines": true,
+          "fontEffects": "Normal",
+          "fontEncoding": "Unicode",
+          "fontFamilyName": "Times New Roman",
+          "fontStyleName": "Regular",
+          "fontType": "TTOpenType",
+          "haloSize": 1,
+          "height": 18,
+          "hinting": "Default",
+          "horizontalAlignment": "Center",
+          "kerning": true,
+          "letterWidth": 100,
+          "ligatures": false,
+          "lineGapType": "ExtraLeading",
+          "shadowColor": {
+            "type": "CIMRGBColor",
+            "values": [
+              0,
+              0,
+              0,
+              100
+            ]
+          },
+          "symbol": {
+            "type": "CIMPolygonSymbol",
+            "symbolLayers": [
+              {
+                "type": "CIMSolidFill",
+                "enable": true,
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    100
+                  ]
+                }
+              }
+            ],
+            "angleAlignment": "Map"
+          },
+          "symbol3DProperties": {
+            "type": "CIM3DSymbolProperties",
+            "dominantSizeAxis3D": "Z",
+            "rotationOrder3D": "YXZ",
+            "scaleZ": 1,
+            "scaleY": 1
+          },
+          "textCase": "Normal",
+          "textDirection": "LTR",
+          "verticalAlignment": "Baseline",
+          "verticalGlyphOrientation": "Right",
+          "wordSpacing": 100,
+          "billboardMode3D": "FaceNearPlane"
+        },
+        "symbolName": "Symbol_1244"
+      },
+      "units": {
+        "uwkid": 9036
+      },
+      "barWidth": 48.618785888704615,
+      "divisionMarkHeight": 7,
+      "divisionMarkSymbol": {
+        "type": "CIMSymbolReference",
+        "symbol": {
+          "type": "CIMLineSymbol",
+          "symbolLayers": [
+            {
+              "type": "CIMSolidStroke",
+              "enable": true,
+              "capStyle": "Round",
+              "joinStyle": "Round",
+              "lineStyle3D": "Strip",
+              "miterLimit": 10,
+              "width": 1,
+              "height3D": 1,
+              "anchor3D": "Center",
+              "color": {
+                "type": "CIMRGBColor",
+                "values": [
+                  0,
+                  0,
+                  0,
+                  100
+                ]
+              }
+            }
+          ]
+        },
+        "symbolName": "Symbol_1245"
+      },
+      "markFrequency": "None",
+      "markPosition": "Above",
+      "subdivisionMarkHeight": 5,
+      "subdivisionMarkSymbol": {
+        "type": "CIMSymbolReference",
+        "symbol": {
+          "type": "CIMLineSymbol",
+          "symbolLayers": [
+            {
+              "type": "CIMSolidStroke",
+              "enable": true,
+              "capStyle": "Round",
+              "joinStyle": "Round",
+              "lineStyle3D": "Strip",
+              "miterLimit": 10,
+              "width": 1,
+              "height3D": 1,
+              "anchor3D": "Center",
+              "color": {
+                "type": "CIMRGBColor",
+                "values": [
+                  0,
+                  0,
+                  0,
+                  100
+                ]
+              }
+            }
+          ]
+        },
+        "symbolName": "Symbol_1246"
+      },
+      "midpointMarkHeight": 5,
+      "fillSymbol1": {
+        "type": "CIMSymbolReference",
+        "symbol": {
+          "type": "CIMPolygonSymbol",
+          "symbolLayers": [
+            {
+              "type": "CIMSolidStroke",
+              "enable": true,
+              "capStyle": "Round",
+              "joinStyle": "Round",
+              "lineStyle3D": "Strip",
+              "miterLimit": 10,
+              "width": 1,
+              "height3D": 1,
+              "anchor3D": "Center",
+              "color": {
+                "type": "CIMRGBColor",
+                "values": [
+                  0,
+                  0,
+                  0,
+                  100
+                ]
+              }
+            },
+            {
+              "type": "CIMSolidFill",
+              "enable": true,
+              "color": {
+                "type": "CIMRGBColor",
+                "values": [
+                  0,
+                  0,
+                  0,
+                  100
+                ]
+              }
+            }
+          ],
+          "angleAlignment": "Map"
+        },
+        "symbolName": "Symbol_1241"
+      },
+      "fillSymbol2": {
+        "type": "CIMSymbolReference",
+        "symbol": {
+          "type": "CIMPolygonSymbol",
+          "symbolLayers": [
+            {
+              "type": "CIMSolidStroke",
+              "enable": true,
+              "capStyle": "Round",
+              "joinStyle": "Round",
+              "lineStyle3D": "Strip",
+              "miterLimit": 10,
+              "width": 1,
+              "height3D": 1,
+              "anchor3D": "Center",
+              "color": {
+                "type": "CIMRGBColor",
+                "values": [
+                  0,
+                  0,
+                  0,
+                  100
+                ]
+              }
+            }
+          ],
+          "angleAlignment": "Map"
+        },
+        "symbolName": "Symbol_1242"
+      },
+      "style": "Alternating"
+    },
+    {
+      "type": "CIMGraphicElement",
+      "anchor": "BottomLeftCorner",
+      "name": "标题",
+      "visible": true,
+      "rotationCenter": {
+        "x": 54.679057444423684,
+        "y": 78.46731353678848
+      },
+      "graphic": {
+        "type": "CIMParagraphTextGraphic",
+        "symbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMTextSymbol",
+            "blockProgression": "TTB",
+            "depth3D": 1,
+            "extrapolateBaselines": true,
+            "fontEffects": "Normal",
+            "fontEncoding": "Unicode",
+            "fontFamilyName": "Times New Roman",
+            "fontStyleName": "Bold",
+            "fontType": "TTOpenType",
+            "haloSize": 1,
+            "height": 20,
+            "hinting": "Default",
+            "horizontalAlignment": "Center",
+            "kerning": true,
+            "letterWidth": 100,
+            "ligatures": true,
+            "lineGapType": "ExtraLeading",
+            "symbol": {
+              "type": "CIMPolygonSymbol",
+              "symbolLayers": [
+                {
+                  "type": "CIMSolidFill",
+                  "enable": true,
+                  "color": {
+                    "type": "CIMRGBColor",
+                    "values": [
+                      0,
+                      0,
+                      0,
+                      100
+                    ]
+                  }
+                }
+              ],
+              "angleAlignment": "Map"
+            },
+            "symbol3DProperties": {
+              "type": "CIM3DSymbolProperties",
+              "dominantSizeAxis3D": "Z",
+              "rotationOrder3D": "YXZ",
+              "scaleZ": 1,
+              "scaleY": 1
+            },
+            "textCase": "Normal",
+            "textDirection": "LTR",
+            "verticalAlignment": "Bottom",
+            "verticalGlyphOrientation": "Right",
+            "wordSpacing": 100,
+            "billboardMode3D": "FaceNearPlane"
+          }
+        },
+        "blendingMode": "Alpha",
+        "attributes": {
+          "type": "PropertySet",
+          "propertySetItems": [
+            "ShowOverflow",
+            true,
+            "CheckSpelling",
+            true,
+            "SupportsHyperlinks",
+            true
+          ]
+        },
+        "placement": "Unspecified",
+        "text": "Legend",
+        "shape": {
+          "rings": [
+            [
+              [
+                54.679057444423684,
+                78.46731353678848
+              ],
+              [
+                54.679057444423684,
+                86.13274745605929
+              ],
+              [
+                88.82993626033503,
+                86.13274745605929
+              ],
+              [
+                88.82993626033503,
+                78.46731353678848
+              ],
+              [
+                54.679057444423684,
+                78.46731353678848
+              ]
+            ]
+          ]
+        },
+        "frame": {
+          "type": "CIMGraphicFrame",
+          "backgroundSymbol": {
+            "type": "CIMSymbolReference",
+            "symbol": {
+              "type": "CIMPolygonSymbol",
+              "angleAlignment": "Map"
+            }
+          },
+          "borderSymbol": {
+            "type": "CIMSymbolReference",
+            "symbol": {
+              "type": "CIMLineSymbol",
+              "symbolLayers": [
+                {
+                  "type": "CIMSolidStroke",
+                  "enable": true,
+                  "capStyle": "Round",
+                  "joinStyle": "Miter",
+                  "lineStyle3D": "Strip",
+                  "miterLimit": 10,
+                  "width": 1,
+                  "height3D": 1,
+                  "anchor3D": "Center",
+                  "color": {
+                    "type": "CIMRGBColor",
+                    "values": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          "shadowSymbol": {
+            "type": "CIMSymbolReference",
+            "symbol": {
+              "type": "CIMPolygonSymbol",
+              "angleAlignment": "Map"
+            }
+          },
+          "shadowOffsetX": 10,
+          "shadowOffsetY": -10
+        },
+        "columnCount": 1,
+        "columnGap": 5
+      }
+    },
+    {
+      "type": "CIMGroupElement",
+      "anchor": "BottomLeftCorner",
+      "name": "组元素 2",
+      "visible": true,
+      "rotationCenter": {
+        "x": 63.719182310345644,
+        "y": 41.491522327749514
+      },
+      "expanded": true,
+      "frame": {
+        "rings": [
+          [
+            [
+              63.719182310345644,
+              41.491522327749514
+            ],
+            [
+              63.719182310345644,
+              76.27097638743197
+            ],
+            [
+              132.2359540853118,
+              76.27097638743197
+            ],
+            [
+              132.2359540853118,
+              41.491522327749514
+            ],
+            [
+              63.719182310345644,
+              41.491522327749514
+            ]
+          ]
+        ]
+      },
+      "graphicFrame": {
+        "type": "CIMGraphicFrame",
+        "backgroundSymbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMPolygonSymbol",
+            "angleAlignment": "Map"
+          }
+        },
+        "borderSymbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMLineSymbol",
+            "symbolLayers": [
+              {
+                "type": "CIMSolidStroke",
+                "enable": true,
+                "capStyle": "Round",
+                "joinStyle": "Miter",
+                "lineStyle3D": "Strip",
+                "miterLimit": 10,
+                "width": 1,
+                "height3D": 1,
+                "anchor3D": "Center",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "shadowSymbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMPolygonSymbol",
+            "angleAlignment": "Map"
+          }
+        },
+        "shadowOffsetX": 10,
+        "shadowOffsetY": -10
+      },
+      "elements": [
+        {
+          "type": "CIMGraphicElement",
+          "anchor": "BottomLeftCorner",
+          "name": "图面",
+          "visible": true,
+          "rotationCenter": {
+            "x": 64.53523467546496,
+            "y": 72.83134842697999
+          },
+          "graphic": {
+            "type": "CIMLineGraphic",
+            "symbol": {
+              "type": "CIMSymbolReference",
+              "symbol": {
+                "type": "CIMLineSymbol",
+                "symbolLayers": [
+                  {
+                    "type": "CIMSolidStroke",
+                    "enable": true,
+                    "name": "New_d40d0246-904a-4504-ba90-35fe0fdc46c0",
+                    "capStyle": "Round",
+                    "joinStyle": "Round",
+                    "lineStyle3D": "Strip",
+                    "miterLimit": 10,
+                    "width": 0.7777777777777778,
+                    "height3D": 1,
+                    "anchor3D": "Center",
+                    "color": {
+                      "type": "CIMRGBColor",
+                      "values": [
+                        0,
+                        0,
+                        0,
+                        100
+                      ]
+                    }
+                  },
+                  {
+                    "type": "CIMSolidStroke",
+                    "enable": true,
+                    "capStyle": "Round",
+                    "joinStyle": "Round",
+                    "lineStyle3D": "Strip",
+                    "miterLimit": 10,
+                    "width": 7,
+                    "height3D": 1,
+                    "anchor3D": "Center",
+                    "color": {
+                      "type": "CIMRGBColor",
+                      "values": [
+                        153,
+                        135,
+                        219,
+                        100
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            "blendingMode": "Alpha",
+            "attributes": {
+              "type": "PropertySet",
+              "propertySetItems": [
+                "CacheBounds",
+                true
+              ]
+            },
+            "placement": "Unspecified",
+            "line": {
+              "paths": [
+                [
+                  [
+                    64.53523467546496,
+                    72.83134842697999
+                  ],
+                  [
+                    76.72095886458403,
+                    72.83134842697999
+                  ]
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "type": "CIMGraphicElement",
+          "anchor": "BottomLeftCorner",
+          "name": "一级河流",
+          "visible": true,
+          "rotationCenter": {
+            "x": 80.39833693674572,
+            "y": 61.16146142118142
+          },
+          "graphic": {
+            "type": "CIMParagraphTextGraphic",
+            "symbol": {
+              "type": "CIMSymbolReference",
+              "symbol": {
+                "type": "CIMTextSymbol",
+                "blockProgression": "TTB",
+                "depth3D": 1,
+                "extrapolateBaselines": true,
+                "fontEffects": "Normal",
+                "fontEncoding": "Unicode",
+                "fontFamilyName": "Times New Roman",
+                "fontStyleName": "Regular",
+                "fontType": "TTOpenType",
+                "haloSize": 1,
+                "height": 18,
+                "hinting": "Default",
+                "horizontalAlignment": "Left",
+                "kerning": true,
+                "letterWidth": 100,
+                "ligatures": true,
+                "lineGapType": "ExtraLeading",
+                "symbol": {
+                  "type": "CIMPolygonSymbol",
+                  "symbolLayers": [
+                    {
+                      "type": "CIMSolidFill",
+                      "enable": true,
+                      "color": {
+                        "type": "CIMRGBColor",
+                        "values": [
+                          0,
+                          0,
+                          0,
+                          100
+                        ]
+                      }
+                    }
+                  ],
+                  "angleAlignment": "Map"
+                },
+                "symbol3DProperties": {
+                  "type": "CIM3DSymbolProperties",
+                  "dominantSizeAxis3D": "Z",
+                  "rotationOrder3D": "YXZ",
+                  "scaleZ": 1,
+                  "scaleY": 1
+                },
+                "textCase": "Normal",
+                "textDirection": "LTR",
+                "verticalAlignment": "Center",
+                "verticalGlyphOrientation": "Right",
+                "wordSpacing": 100,
+                "billboardMode3D": "FaceNearPlane"
+              }
+            },
+            "blendingMode": "Alpha",
+            "attributes": {
+              "type": "PropertySet",
+              "propertySetItems": [
+                "ShowOverflow",
+                true,
+                "CheckSpelling",
+                true,
+                "SupportsHyperlinks",
+                true
+              ]
+            },
+            "placement": "Unspecified",
+            "text": "River",
+            "shape": {
+              "rings": [
+                [
+                  [
+                    80.39833693674572,
+                    61.16146142118142
+                  ],
+                  [
+                    80.39833693674572,
+                    68.04071734208543
+                  ],
+                  [
+                    97.26153558392437,
+                    68.04071734208543
+                  ],
+                  [
+                    97.26153558392437,
+                    61.16146142118142
+                  ],
+                  [
+                    80.39833693674572,
+                    61.16146142118142
+                  ]
+                ]
+              ]
+            },
+            "frame": {
+              "type": "CIMGraphicFrame",
+              "backgroundSymbol": {
+                "type": "CIMSymbolReference",
+                "symbol": {
+                  "type": "CIMPolygonSymbol",
+                  "angleAlignment": "Map"
+                }
+              },
+              "borderSymbol": {
+                "type": "CIMSymbolReference",
+                "symbol": {
+                  "type": "CIMLineSymbol",
+                  "symbolLayers": [
+                    {
+                      "type": "CIMSolidStroke",
+                      "enable": true,
+                      "capStyle": "Round",
+                      "joinStyle": "Miter",
+                      "lineStyle3D": "Strip",
+                      "miterLimit": 10,
+                      "width": 1,
+                      "height3D": 1,
+                      "anchor3D": "Center",
+                      "color": {
+                        "type": "CIMRGBColor",
+                        "values": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              "shadowSymbol": {
+                "type": "CIMSymbolReference",
+                "symbol": {
+                  "type": "CIMPolygonSymbol",
+                  "angleAlignment": "Map"
+                }
+              },
+              "shadowOffsetX": 10,
+              "shadowOffsetY": -10
+            },
+            "columnCount": 1,
+            "columnGap": 5
+          }
+        },
+        {
+          "type": "CIMGraphicElement",
+          "anchor": "BottomLeftCorner",
+          "name": "图面 3",
+          "visible": true,
+          "rotationCenter": {
+            "x": 64.53523467546498,
+            "y": 64.60108938163344
+          },
+          "graphic": {
+            "type": "CIMLineGraphic",
+            "symbol": {
+              "type": "CIMSymbolReference",
+              "symbol": {
+                "type": "CIMLineSymbol",
+                "symbolLayers": [
+                  {
+                    "type": "CIMSolidStroke",
+                    "enable": true,
+                    "capStyle": "Round",
+                    "joinStyle": "Round",
+                    "lineStyle3D": "Strip",
+                    "miterLimit": 10,
+                    "width": 5,
+                    "height3D": 1,
+                    "anchor3D": "Center",
+                    "color": {
+                      "type": "CIMRGBColor",
+                      "values": [
+                        0,
+                        169,
+                        230,
+                        100
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            "blendingMode": "Alpha",
+            "attributes": {
+              "type": "PropertySet",
+              "propertySetItems": [
+                "CacheBounds",
+                true
+              ]
+            },
+            "placement": "Unspecified",
+            "line": {
+              "paths": [
+                [
+                  [
+                    64.53523467546498,
+                    64.60108938163344
+                  ],
+                  [
+                    76.72095886458406,
+                    64.60108938163344
+                  ]
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "type": "CIMGraphicElement",
+          "anchor": "BottomLeftCorner",
+          "name": "一级河流 1",
+          "visible": true,
+          "rotationCenter": {
+            "x": 80.39833693674572,
+            "y": 69.39172046652797
+          },
+          "graphic": {
+            "type": "CIMParagraphTextGraphic",
+            "symbol": {
+              "type": "CIMSymbolReference",
+              "symbol": {
+                "type": "CIMTextSymbol",
+                "blockProgression": "TTB",
+                "depth3D": 1,
+                "extrapolateBaselines": true,
+                "fontEffects": "Normal",
+                "fontEncoding": "Unicode",
+                "fontFamilyName": "Times New Roman",
+                "fontStyleName": "Regular",
+                "fontType": "TTOpenType",
+                "haloSize": 1,
+                "height": 18,
+                "hinting": "Default",
+                "horizontalAlignment": "Left",
+                "kerning": true,
+                "letterWidth": 100,
+                "ligatures": true,
+                "lineGapType": "ExtraLeading",
+                "symbol": {
+                  "type": "CIMPolygonSymbol",
+                  "symbolLayers": [
+                    {
+                      "type": "CIMSolidFill",
+                      "enable": true,
+                      "color": {
+                        "type": "CIMRGBColor",
+                        "values": [
+                          0,
+                          0,
+                          0,
+                          100
+                        ]
+                      }
+                    }
+                  ],
+                  "angleAlignment": "Map"
+                },
+                "symbol3DProperties": {
+                  "type": "CIM3DSymbolProperties",
+                  "dominantSizeAxis3D": "Z",
+                  "rotationOrder3D": "YXZ",
+                  "scaleZ": 1,
+                  "scaleY": 1
+                },
+                "textCase": "Normal",
+                "textDirection": "LTR",
+                "verticalAlignment": "Center",
+                "verticalGlyphOrientation": "Right",
+                "wordSpacing": 100,
+                "billboardMode3D": "FaceNearPlane"
+              }
+            },
+            "blendingMode": "Alpha",
+            "attributes": {
+              "type": "PropertySet",
+              "propertySetItems": [
+                "ShowOverflow",
+                true,
+                "CheckSpelling",
+                true,
+                "SupportsHyperlinks",
+                true
+              ]
+            },
+            "placement": "Unspecified",
+            "text": "National boundary",
+            "shape": {
+              "rings": [
+                [
+                  [
+                    80.39833693674572,
+                    69.39172046652797
+                  ],
+                  [
+                    80.39833693674572,
+                    76.27097638743197
+                  ],
+                  [
+                    132.2359540853118,
+                    76.27097638743197
+                  ],
+                  [
+                    132.2359540853118,
+                    69.39172046652797
+                  ],
+                  [
+                    80.39833693674572,
+                    69.39172046652797
+                  ]
+                ]
+              ]
+            },
+            "frame": {
+              "type": "CIMGraphicFrame",
+              "backgroundSymbol": {
+                "type": "CIMSymbolReference",
+                "symbol": {
+                  "type": "CIMPolygonSymbol",
+                  "angleAlignment": "Map"
+                }
+              },
+              "borderSymbol": {
+                "type": "CIMSymbolReference",
+                "symbol": {
+                  "type": "CIMLineSymbol",
+                  "symbolLayers": [
+                    {
+                      "type": "CIMSolidStroke",
+                      "enable": true,
+                      "capStyle": "Round",
+                      "joinStyle": "Miter",
+                      "lineStyle3D": "Strip",
+                      "miterLimit": 10,
+                      "width": 1,
+                      "height3D": 1,
+                      "anchor3D": "Center",
+                      "color": {
+                        "type": "CIMRGBColor",
+                        "values": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              "shadowSymbol": {
+                "type": "CIMSymbolReference",
+                "symbol": {
+                  "type": "CIMPolygonSymbol",
+                  "angleAlignment": "Map"
+                }
+              },
+              "shadowOffsetX": 10,
+              "shadowOffsetY": -10
+            },
+            "columnCount": 1,
+            "columnGap": 5
+          }
+        },
+        {
+          "type": "CIMGroupElement",
+          "anchor": "BottomLeftCorner",
+          "name": "组元素",
+          "visible": true,
+          "rotationCenter": {
+            "x": 63.719182310345644,
+            "y": 50.814705557396834
+          },
+          "expanded": true,
+          "frame": {
+            "rings": [
+              [
+                [
+                  63.719182310345644,
+                  50.814705557396834
+                ],
+                [
+                  63.719182310345644,
+                  57.69396147830085
+                ],
+                [
+                  112.08086518244409,
+                  57.69396147830085
+                ],
+                [
+                  112.08086518244409,
+                  50.814705557396834
+                ],
+                [
+                  63.719182310345644,
+                  50.814705557396834
+                ]
+              ]
+            ]
+          },
+          "graphicFrame": {
+            "type": "CIMGraphicFrame",
+            "backgroundSymbol": {
+              "type": "CIMSymbolReference",
+              "symbol": {
+                "type": "CIMPolygonSymbol",
+                "angleAlignment": "Map"
+              }
+            },
+            "borderSymbol": {
+              "type": "CIMSymbolReference",
+              "symbol": {
+                "type": "CIMLineSymbol",
+                "symbolLayers": [
+                  {
+                    "type": "CIMSolidStroke",
+                    "enable": true,
+                    "capStyle": "Round",
+                    "joinStyle": "Miter",
+                    "lineStyle3D": "Strip",
+                    "miterLimit": 10,
+                    "width": 1,
+                    "height3D": 1,
+                    "anchor3D": "Center",
+                    "color": {
+                      "type": "CIMRGBColor",
+                      "values": [
+                        0,
+                        0,
+                        0,
+                        0
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            "shadowSymbol": {
+              "type": "CIMSymbolReference",
+              "symbol": {
+                "type": "CIMPolygonSymbol",
+                "angleAlignment": "Map"
+              }
+            },
+            "shadowOffsetX": 10,
+            "shadowOffsetY": -10
+          },
+          "elements": [
+            {
+              "type": "CIMGraphicElement",
+              "anchor": "BottomLeftCorner",
+              "name": "图面 2",
+              "visible": true,
+              "rotationCenter": {
+                "x": 63.719182310345644,
+                "y": 52.04753771311208
+              },
+              "graphic": {
+                "type": "CIMPolygonGraphic",
+                "symbol": {
+                  "type": "CIMSymbolReference",
+                  "symbol": {
+                    "type": "CIMPolygonSymbol",
+                    "effects": [
+                      {
+                        "type": "CIMGeometricEffectOffset",
+                        "method": "Mitered",
+                        "offset": -0.5,
+                        "option": "Fast"
+                      }
+                    ],
+                    "symbolLayers": [
+                      {
+                        "type": "CIMSolidStroke",
+                        "enable": true,
+                        "capStyle": "Round",
+                        "joinStyle": "Round",
+                        "lineStyle3D": "Strip",
+                        "miterLimit": 10,
+                        "width": 1,
+                        "height3D": 1,
+                        "anchor3D": "Center",
+                        "color": {
+                          "type": "CIMRGBColor",
+                          "values": [
+                            156,
+                            156,
+                            156,
+                            100
+                          ]
+                        }
+                      },
+                      {
+                        "type": "CIMSolidFill",
+                        "enable": true,
+                        "color": {
+                          "type": "CIMRGBColor",
+                          "values": [
+                            255,
+                            255,
+                            255,
+                            100
+                          ]
+                        }
+                      }
+                    ],
+                    "angleAlignment": "Map"
+                  }
+                },
+                "blendingMode": "Alpha",
+                "attributes": {
+                  "type": "PropertySet",
+                  "propertySetItems": [
+                    "CacheBounds",
+                    true,
+                    "GlyphBounds",
+                    false
+                  ]
+                },
+                "placement": "Unspecified",
+                "polygon": {
+                  "rings": [
+                    [
+                      [
+                        63.719182310345644,
+                        52.04753771311208
+                      ],
+                      [
+                        63.719182310345644,
+                        57.03417046056815
+                      ],
+                      [
+                        76.92046462888274,
+                        57.03417046056815
+                      ],
+                      [
+                        76.92046462888274,
+                        52.04753771311208
+                      ],
+                      [
+                        63.719182310345644,
+                        52.04753771311208
+                      ]
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "type": "CIMGraphicElement",
+              "anchor": "BottomLeftCorner",
+              "name": "一级河流 2",
+              "visible": true,
+              "rotationCenter": {
+                "x": 80.39833693674575,
+                "y": 50.814705557396834
+              },
+              "graphic": {
+                "type": "CIMParagraphTextGraphic",
+                "symbol": {
+                  "type": "CIMSymbolReference",
+                  "symbol": {
+                    "type": "CIMTextSymbol",
+                    "blockProgression": "TTB",
+                    "depth3D": 1,
+                    "extrapolateBaselines": true,
+                    "fontEffects": "Normal",
+                    "fontEncoding": "Unicode",
+                    "fontFamilyName": "Times New Roman",
+                    "fontStyleName": "Regular",
+                    "fontType": "TTOpenType",
+                    "haloSize": 1,
+                    "height": 18,
+                    "hinting": "Default",
+                    "horizontalAlignment": "Left",
+                    "kerning": true,
+                    "letterWidth": 100,
+                    "ligatures": true,
+                    "lineGapType": "ExtraLeading",
+                    "symbol": {
+                      "type": "CIMPolygonSymbol",
+                      "symbolLayers": [
+                        {
+                          "type": "CIMSolidFill",
+                          "enable": true,
+                          "color": {
+                            "type": "CIMRGBColor",
+                            "values": [
+                              0,
+                              0,
+                              0,
+                              100
+                            ]
+                          }
+                        }
+                      ],
+                      "angleAlignment": "Map"
+                    },
+                    "symbol3DProperties": {
+                      "type": "CIM3DSymbolProperties",
+                      "dominantSizeAxis3D": "Z",
+                      "rotationOrder3D": "YXZ",
+                      "scaleZ": 1,
+                      "scaleY": 1
+                    },
+                    "textCase": "Normal",
+                    "textDirection": "LTR",
+                    "verticalAlignment": "Center",
+                    "verticalGlyphOrientation": "Right",
+                    "wordSpacing": 100,
+                    "billboardMode3D": "FaceNearPlane"
+                  }
+                },
+                "blendingMode": "Alpha",
+                "attributes": {
+                  "type": "PropertySet",
+                  "propertySetItems": [
+                    "ShowOverflow",
+                    true,
+                    "CheckSpelling",
+                    true,
+                    "SupportsHyperlinks",
+                    true
+                  ]
+                },
+                "placement": "Unspecified",
+                "text": "Province",
+                "shape": {
+                  "rings": [
+                    [
+                      [
+                        80.39833693674575,
+                        50.814705557396834
+                      ],
+                      [
+                        80.39833693674575,
+                        57.69396147830085
+                      ],
+                      [
+                        112.08086518244409,
+                        57.69396147830085
+                      ],
+                      [
+                        112.08086518244409,
+                        50.814705557396834
+                      ],
+                      [
+                        80.39833693674575,
+                        50.814705557396834
+                      ]
+                    ]
+                  ]
+                },
+                "frame": {
+                  "type": "CIMGraphicFrame",
+                  "backgroundSymbol": {
+                    "type": "CIMSymbolReference",
+                    "symbol": {
+                      "type": "CIMPolygonSymbol",
+                      "angleAlignment": "Map"
+                    }
+                  },
+                  "borderSymbol": {
+                    "type": "CIMSymbolReference",
+                    "symbol": {
+                      "type": "CIMLineSymbol",
+                      "symbolLayers": [
+                        {
+                          "type": "CIMSolidStroke",
+                          "enable": true,
+                          "capStyle": "Round",
+                          "joinStyle": "Miter",
+                          "lineStyle3D": "Strip",
+                          "miterLimit": 10,
+                          "width": 1,
+                          "height3D": 1,
+                          "anchor3D": "Center",
+                          "color": {
+                            "type": "CIMRGBColor",
+                            "values": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "shadowSymbol": {
+                    "type": "CIMSymbolReference",
+                    "symbol": {
+                      "type": "CIMPolygonSymbol",
+                      "angleAlignment": "Map"
+                    }
+                  },
+                  "shadowOffsetX": 10,
+                  "shadowOffsetY": -10
+                },
+                "columnCount": 1,
+                "columnGap": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "CIMGroupElement",
+          "anchor": "BottomLeftCorner",
+          "name": "组元素 1",
+          "visible": true,
+          "rotationCenter": {
+            "x": 63.71918231034567,
+            "y": 41.491522327749514
+          },
+          "expanded": true,
+          "frame": {
+            "rings": [
+              [
+                [
+                  63.71918231034567,
+                  41.491522327749514
+                ],
+                [
+                  63.71918231034567,
+                  48.37077824865353
+                ],
+                [
+                  112.08086518244411,
+                  48.37077824865353
+                ],
+                [
+                  112.08086518244411,
+                  41.491522327749514
+                ],
+                [
+                  63.71918231034567,
+                  41.491522327749514
+                ]
+              ]
+            ]
+          },
+          "graphicFrame": {
+            "type": "CIMGraphicFrame",
+            "backgroundSymbol": {
+              "type": "CIMSymbolReference",
+              "symbol": {
+                "type": "CIMPolygonSymbol",
+                "angleAlignment": "Map"
+              }
+            },
+            "borderSymbol": {
+              "type": "CIMSymbolReference",
+              "symbol": {
+                "type": "CIMLineSymbol",
+                "symbolLayers": [
+                  {
+                    "type": "CIMSolidStroke",
+                    "enable": true,
+                    "capStyle": "Round",
+                    "joinStyle": "Miter",
+                    "lineStyle3D": "Strip",
+                    "miterLimit": 10,
+                    "width": 1,
+                    "height3D": 1,
+                    "anchor3D": "Center",
+                    "color": {
+                      "type": "CIMRGBColor",
+                      "values": [
+                        0,
+                        0,
+                        0,
+                        0
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            "shadowSymbol": {
+              "type": "CIMSymbolReference",
+              "symbol": {
+                "type": "CIMPolygonSymbol",
+                "angleAlignment": "Map"
+              }
+            },
+            "shadowOffsetX": 10,
+            "shadowOffsetY": -10
+          },
+          "elements": [
+            {
+              "type": "CIMGraphicElement",
+              "anchor": "BottomLeftCorner",
+              "name": "图面 5",
+              "visible": true,
+              "rotationCenter": {
+                "x": 63.71918231034567,
+                "y": 41.971636679408626
+              },
+              "graphic": {
+                "type": "CIMPolygonGraphic",
+                "symbol": {
+                  "type": "CIMSymbolReference",
+                  "symbol": {
+                    "type": "CIMPolygonSymbol",
+                    "effects": [
+                      {
+                        "type": "CIMGeometricEffectOffset",
+                        "method": "Mitered",
+                        "offset": -0.5,
+                        "option": "Fast"
+                      }
+                    ],
+                    "symbolLayers": [
+                      {
+                        "type": "CIMSolidStroke",
+                        "enable": true,
+                        "capStyle": "Round",
+                        "joinStyle": "Round",
+                        "lineStyle3D": "Strip",
+                        "miterLimit": 10,
+                        "width": 1,
+                        "height3D": 1,
+                        "anchor3D": "Center",
+                        "color": {
+                          "type": "CIMRGBColor",
+                          "values": [
+                            156,
+                            156,
+                            156,
+                            100
+                          ]
+                        }
+                      },
+                      {
+                        "type": "CIMSolidFill",
+                        "enable": true,
+                        "color": {
+                          "type": "CIMRGBColor",
+                          "values": [
+                            225,
+                            225,
+                            225,
+                            100
+                          ]
+                        }
+                      }
+                    ],
+                    "angleAlignment": "Map"
+                  }
+                },
+                "blendingMode": "Alpha",
+                "attributes": {
+                  "type": "PropertySet",
+                  "propertySetItems": [
+                    "CacheBounds",
+                    true,
+                    "GlyphBounds",
+                    false
+                  ]
+                },
+                "placement": "Unspecified",
+                "polygon": {
+                  "rings": [
+                    [
+                      [
+                        63.71918231034567,
+                        41.971636679408626
+                      ],
+                      [
+                        63.71918231034567,
+                        46.57820107698213
+                      ],
+                      [
+                        76.92046462888277,
+                        46.57820107698213
+                      ],
+                      [
+                        76.92046462888277,
+                        41.971636679408626
+                      ],
+                      [
+                        63.71918231034567,
+                        41.971636679408626
+                      ]
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "type": "CIMGraphicElement",
+              "anchor": "BottomLeftCorner",
+              "name": "一级河流 3",
+              "visible": true,
+              "rotationCenter": {
+                "x": 80.39833693674578,
+                "y": 41.491522327749514
+              },
+              "graphic": {
+                "type": "CIMParagraphTextGraphic",
+                "symbol": {
+                  "type": "CIMSymbolReference",
+                  "symbol": {
+                    "type": "CIMTextSymbol",
+                    "blockProgression": "TTB",
+                    "depth3D": 1,
+                    "extrapolateBaselines": true,
+                    "fontEffects": "Normal",
+                    "fontEncoding": "Unicode",
+                    "fontFamilyName": "Times New Roman",
+                    "fontStyleName": "Regular",
+                    "fontType": "TTOpenType",
+                    "haloSize": 1,
+                    "height": 18,
+                    "hinting": "Default",
+                    "horizontalAlignment": "Left",
+                    "kerning": true,
+                    "letterWidth": 100,
+                    "ligatures": true,
+                    "lineGapType": "ExtraLeading",
+                    "symbol": {
+                      "type": "CIMPolygonSymbol",
+                      "symbolLayers": [
+                        {
+                          "type": "CIMSolidFill",
+                          "enable": true,
+                          "color": {
+                            "type": "CIMRGBColor",
+                            "values": [
+                              0,
+                              0,
+                              0,
+                              100
+                            ]
+                          }
+                        }
+                      ],
+                      "angleAlignment": "Map"
+                    },
+                    "symbol3DProperties": {
+                      "type": "CIM3DSymbolProperties",
+                      "dominantSizeAxis3D": "Z",
+                      "rotationOrder3D": "YXZ",
+                      "scaleZ": 1,
+                      "scaleY": 1
+                    },
+                    "textCase": "Normal",
+                    "textDirection": "LTR",
+                    "verticalAlignment": "Center",
+                    "verticalGlyphOrientation": "Right",
+                    "wordSpacing": 100,
+                    "billboardMode3D": "FaceNearPlane"
+                  }
+                },
+                "blendingMode": "Alpha",
+                "attributes": {
+                  "type": "PropertySet",
+                  "propertySetItems": [
+                    "ShowOverflow",
+                    true,
+                    "CheckSpelling",
+                    true,
+                    "SupportsHyperlinks",
+                    true
+                  ]
+                },
+                "placement": "Unspecified",
+                "text": "Study area",
+                "shape": {
+                  "rings": [
+                    [
+                      [
+                        80.39833693674578,
+                        41.491522327749514
+                      ],
+                      [
+                        80.39833693674578,
+                        48.37077824865353
+                      ],
+                      [
+                        112.08086518244411,
+                        48.37077824865353
+                      ],
+                      [
+                        112.08086518244411,
+                        41.491522327749514
+                      ],
+                      [
+                        80.39833693674578,
+                        41.491522327749514
+                      ]
+                    ]
+                  ]
+                },
+                "frame": {
+                  "type": "CIMGraphicFrame",
+                  "backgroundSymbol": {
+                    "type": "CIMSymbolReference",
+                    "symbol": {
+                      "type": "CIMPolygonSymbol",
+                      "angleAlignment": "Map"
+                    }
+                  },
+                  "borderSymbol": {
+                    "type": "CIMSymbolReference",
+                    "symbol": {
+                      "type": "CIMLineSymbol",
+                      "symbolLayers": [
+                        {
+                          "type": "CIMSolidStroke",
+                          "enable": true,
+                          "capStyle": "Round",
+                          "joinStyle": "Miter",
+                          "lineStyle3D": "Strip",
+                          "miterLimit": 10,
+                          "width": 1,
+                          "height3D": 1,
+                          "anchor3D": "Center",
+                          "color": {
+                            "type": "CIMRGBColor",
+                            "values": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "shadowSymbol": {
+                    "type": "CIMSymbolReference",
+                    "symbol": {
+                      "type": "CIMPolygonSymbol",
+                      "angleAlignment": "Map"
+                    }
+                  },
+                  "shadowOffsetX": 10,
+                  "shadowOffsetY": -10
+                },
+                "columnCount": 1,
+                "columnGap": 5
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "CIMGroupElement",
+      "anchor": "BottomLeftCorner",
+      "name": "组元素 3",
+      "visible": true,
+      "rotationCenter": {
+        "x": 118.25875115633733,
+        "y": 37.43736789419297
+      },
+      "lockedAspectRatio": true,
+      "expanded": true,
+      "frame": {
+        "rings": [
+          [
+            [
+              118.25875115633733,
+              37.43736789419297
+            ],
+            [
+              118.25875115633733,
+              69.39172046652797
+            ],
+            [
+              170.7543940795564,
+              69.39172046652797
+            ],
+            [
+              170.7543940795564,
+              37.43736789419297
+            ],
+            [
+              118.25875115633733,
+              37.43736789419297
+            ]
+          ]
+        ]
+      },
+      "graphicFrame": {
+        "type": "CIMGraphicFrame",
+        "backgroundSymbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMPolygonSymbol",
+            "angleAlignment": "Map"
+          }
+        },
+        "borderSymbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMLineSymbol",
+            "symbolLayers": [
+              {
+                "type": "CIMSolidStroke",
+                "enable": true,
+                "capStyle": "Round",
+                "joinStyle": "Miter",
+                "lineStyle3D": "Strip",
+                "miterLimit": 10,
+                "width": 1,
+                "height3D": 1,
+                "anchor3D": "Center",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "shadowSymbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMPolygonSymbol",
+            "angleAlignment": "Map"
+          }
+        },
+        "shadowOffsetX": 10,
+        "shadowOffsetY": -10
+      },
+      "elements": [
+        {
+          "type": "CIMGraphicElement",
+          "anchor": "BottomLeftCorner",
+          "name": "Saltmarshes",
+          "visible": true,
+          "rotationCenter": {
+            "x": 131.23042936540276,
+            "y": 37.43736789419297
+          },
+          "graphic": {
+            "type": "CIMParagraphTextGraphic",
+            "symbol": {
+              "type": "CIMSymbolReference",
+              "symbol": {
+                "type": "CIMTextSymbol",
+                "blockProgression": "TTB",
+                "depth3D": 1,
+                "extrapolateBaselines": true,
+                "fontEffects": "Normal",
+                "fontEncoding": "Unicode",
+                "fontFamilyName": "Times New Roman",
+                "fontStyleName": "Regular",
+                "fontType": "TTOpenType",
+                "haloSize": 1,
+                "height": 18,
+                "hinting": "Default",
+                "horizontalAlignment": "Left",
+                "kerning": true,
+                "letterWidth": 100,
+                "ligatures": true,
+                "lineGapType": "ExtraLeading",
+                "symbol": {
+                  "type": "CIMPolygonSymbol",
+                  "symbolLayers": [
+                    {
+                      "type": "CIMSolidFill",
+                      "enable": true,
+                      "color": {
+                        "type": "CIMRGBColor",
+                        "values": [
+                          0,
+                          0,
+                          0,
+                          100
+                        ]
+                      }
+                    }
+                  ],
+                  "angleAlignment": "Map"
+                },
+                "symbol3DProperties": {
+                  "type": "CIM3DSymbolProperties",
+                  "dominantSizeAxis3D": "Z",
+                  "rotationOrder3D": "YXZ",
+                  "scaleZ": 1,
+                  "scaleY": 1
+                },
+                "textCase": "Normal",
+                "textDirection": "LTR",
+                "verticalAlignment": "Center",
+                "verticalGlyphOrientation": "Right",
+                "wordSpacing": 100,
+                "billboardMode3D": "FaceNearPlane"
+              }
+            },
+            "blendingMode": "Alpha",
+            "attributes": {
+              "type": "PropertySet",
+              "propertySetItems": [
+                "ShowOverflow",
+                true,
+                "CheckSpelling",
+                true,
+                "SupportsHyperlinks",
+                true
+              ]
+            },
+            "placement": "Unspecified",
+            "text": "Saltmarshes",
+            "shape": {
+              "rings": [
+                [
+                  [
+                    131.23042936540276,
+                    37.43736789419297
+                  ],
+                  [
+                    131.23042936540276,
+                    45.989110415237164
+                  ],
+                  [
+                    170.75439407955636,
+                    45.989110415237164
+                  ],
+                  [
+                    170.75439407955636,
+                    37.43736789419297
+                  ],
+                  [
+                    131.23042936540276,
+                    37.43736789419297
+                  ]
+                ]
+              ]
+            },
+            "frame": {
+              "type": "CIMGraphicFrame",
+              "backgroundSymbol": {
+                "type": "CIMSymbolReference",
+                "symbol": {
+                  "type": "CIMPolygonSymbol",
+                  "angleAlignment": "Map"
+                }
+              },
+              "borderSymbol": {
+                "type": "CIMSymbolReference",
+                "symbol": {
+                  "type": "CIMLineSymbol",
+                  "symbolLayers": [
+                    {
+                      "type": "CIMSolidStroke",
+                      "enable": true,
+                      "capStyle": "Round",
+                      "joinStyle": "Miter",
+                      "lineStyle3D": "Strip",
+                      "miterLimit": 10,
+                      "width": 1,
+                      "height3D": 1,
+                      "anchor3D": "Center",
+                      "color": {
+                        "type": "CIMRGBColor",
+                        "values": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              "shadowSymbol": {
+                "type": "CIMSymbolReference",
+                "symbol": {
+                  "type": "CIMPolygonSymbol",
+                  "angleAlignment": "Map"
+                }
+              },
+              "shadowOffsetX": 10,
+              "shadowOffsetY": -10
+            },
+            "columnCount": 1,
+            "columnGap": 5
+          }
+        },
+        {
+          "type": "CIMGraphicElement",
+          "anchor": "BottomLeftCorner",
+          "name": "图面 6",
+          "visible": true,
+          "rotationCenter": {
+            "x": 122.7637626987361,
+            "y": 40.15011859137749
+          },
+          "lockedAspectRatio": true,
+          "graphic": {
+            "type": "CIMPointGraphic",
+            "symbol": {
+              "type": "CIMSymbolReference",
+              "symbol": {
+                "type": "CIMPointSymbol",
+                "symbolLayers": [
+                  {
+                    "type": "CIMVectorMarker",
+                    "enable": true,
+                    "anchorPoint": {
+                      "x": 0,
+                      "y": 0,
+                      "z": 0
+                    },
+                    "anchorPointUnits": "Relative",
+                    "dominantSizeAxis3D": "Y",
+                    "size": 14,
+                    "billboardMode3D": "FaceNearPlane",
+                    "frame": {
+                      "xmin": -5,
+                      "ymin": -5,
+                      "xmax": 5,
+                      "ymax": 5
+                    },
+                    "markerGraphics": [
+                      {
+                        "type": "CIMMarkerGraphic",
+                        "geometry": {
+                          "curveRings": [
+                            [
+                              [
+                                0,
+                                5
+                              ],
+                              {
+                                "a": [
+                                  [
+                                    0,
+                                    5
+                                  ],
+                                  [
+                                    1.2728230697746809e-15,
+                                    0
+                                  ],
+                                  0,
+                                  1
+                                ]
+                              }
+                            ]
+                          ]
+                        },
+                        "symbol": {
+                          "type": "CIMPolygonSymbol",
+                          "symbolLayers": [
+                            {
+                              "type": "CIMSolidStroke",
+                              "enable": true,
+                              "capStyle": "Round",
+                              "joinStyle": "Round",
+                              "lineStyle3D": "Strip",
+                              "miterLimit": 10,
+                              "width": 0,
+                              "height3D": 1,
+                              "anchor3D": "Center",
+                              "color": {
+                                "type": "CIMRGBColor",
+                                "values": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ]
+                              }
+                            },
+                            {
+                              "type": "CIMSolidFill",
+                              "enable": true,
+                              "color": {
+                                "type": "CIMRGBColor",
+                                "values": [
+                                  231,
+                                  153,
+                                  0,
+                                  100
+                                ]
+                              }
+                            }
+                          ],
+                          "angleAlignment": "Map"
+                        }
+                      }
+                    ],
+                    "scaleSymbolsProportionally": true,
+                    "respectFrame": true
+                  }
+                ],
+                "haloSize": 1,
+                "scaleX": 1,
+                "angleAlignment": "Display"
+              }
+            },
+            "blendingMode": "Alpha",
+            "attributes": {
+              "type": "PropertySet",
+              "propertySetItems": [
+                "CacheBounds",
+                true,
+                "GlyphBounds",
+                false
+              ]
+            },
+            "placement": "Unspecified",
+            "location": {
+              "x": 125.23320714318055,
+              "y": 42.61956303582193
+            }
+          }
+        },
+        {
+          "type": "CIMGraphicElement",
+          "anchor": "BottomLeftCorner",
+          "name": "Mangroves",
+          "visible": true,
+          "rotationCenter": {
+            "x": 131.23042936540278,
+            "y": 45.089007480266375
+          },
+          "graphic": {
+            "type": "CIMParagraphTextGraphic",
+            "symbol": {
+              "type": "CIMSymbolReference",
+              "symbol": {
+                "type": "CIMTextSymbol",
+                "blockProgression": "TTB",
+                "depth3D": 1,
+                "extrapolateBaselines": true,
+                "fontEffects": "Normal",
+                "fontEncoding": "Unicode",
+                "fontFamilyName": "Times New Roman",
+                "fontStyleName": "Regular",
+                "fontType": "TTOpenType",
+                "haloSize": 1,
+                "height": 18,
+                "hinting": "Default",
+                "horizontalAlignment": "Left",
+                "kerning": true,
+                "letterWidth": 100,
+                "ligatures": true,
+                "lineGapType": "ExtraLeading",
+                "symbol": {
+                  "type": "CIMPolygonSymbol",
+                  "symbolLayers": [
+                    {
+                      "type": "CIMSolidFill",
+                      "enable": true,
+                      "color": {
+                        "type": "CIMRGBColor",
+                        "values": [
+                          0,
+                          0,
+                          0,
+                          100
+                        ]
+                      }
+                    }
+                  ],
+                  "angleAlignment": "Map"
+                },
+                "symbol3DProperties": {
+                  "type": "CIM3DSymbolProperties",
+                  "dominantSizeAxis3D": "Z",
+                  "rotationOrder3D": "YXZ",
+                  "scaleZ": 1,
+                  "scaleY": 1
+                },
+                "textCase": "Normal",
+                "textDirection": "LTR",
+                "verticalAlignment": "Center",
+                "verticalGlyphOrientation": "Right",
+                "wordSpacing": 100,
+                "billboardMode3D": "FaceNearPlane"
+              }
+            },
+            "blendingMode": "Alpha",
+            "attributes": {
+              "type": "PropertySet",
+              "propertySetItems": [
+                "ShowOverflow",
+                true,
+                "CheckSpelling",
+                true,
+                "SupportsHyperlinks",
+                true
+              ]
+            },
+            "placement": "Unspecified",
+            "text": "Mangroves",
+            "shape": {
+              "rings": [
+                [
+                  [
+                    131.23042936540278,
+                    45.089007480266375
+                  ],
+                  [
+                    131.23042936540278,
+                    53.66524285610387
+                  ],
+                  [
+                    170.7543940795564,
+                    53.66524285610387
+                  ],
+                  [
+                    170.7543940795564,
+                    45.089007480266375
+                  ],
+                  [
+                    131.23042936540278,
+                    45.089007480266375
+                  ]
+                ]
+              ]
+            },
+            "frame": {
+              "type": "CIMGraphicFrame",
+              "backgroundSymbol": {
+                "type": "CIMSymbolReference",
+                "symbol": {
+                  "type": "CIMPolygonSymbol",
+                  "angleAlignment": "Map"
+                }
+              },
+              "borderSymbol": {
+                "type": "CIMSymbolReference",
+                "symbol": {
+                  "type": "CIMLineSymbol",
+                  "symbolLayers": [
+                    {
+                      "type": "CIMSolidStroke",
+                      "enable": true,
+                      "capStyle": "Round",
+                      "joinStyle": "Miter",
+                      "lineStyle3D": "Strip",
+                      "miterLimit": 10,
+                      "width": 1,
+                      "height3D": 1,
+                      "anchor3D": "Center",
+                      "color": {
+                        "type": "CIMRGBColor",
+                        "values": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              "shadowSymbol": {
+                "type": "CIMSymbolReference",
+                "symbol": {
+                  "type": "CIMPolygonSymbol",
+                  "angleAlignment": "Map"
+                }
+              },
+              "shadowOffsetX": 10,
+              "shadowOffsetY": -10
+            },
+            "columnCount": 1,
+            "columnGap": 5
+          }
+        },
+        {
+          "type": "CIMGraphicElement",
+          "anchor": "BottomLeftCorner",
+          "name": "图面 7",
+          "visible": true,
+          "rotationCenter": {
+            "x": 122.7637626987361,
+            "y": 47.94751062564611
+          },
+          "lockedAspectRatio": true,
+          "graphic": {
+            "type": "CIMPointGraphic",
+            "symbol": {
+              "type": "CIMSymbolReference",
+              "symbol": {
+                "type": "CIMPointSymbol",
+                "symbolLayers": [
+                  {
+                    "type": "CIMVectorMarker",
+                    "enable": true,
+                    "anchorPoint": {
+                      "x": 0,
+                      "y": 0,
+                      "z": 0
+                    },
+                    "anchorPointUnits": "Relative",
+                    "dominantSizeAxis3D": "Y",
+                    "size": 14,
+                    "billboardMode3D": "FaceNearPlane",
+                    "frame": {
+                      "xmin": -5,
+                      "ymin": -5,
+                      "xmax": 5,
+                      "ymax": 5
+                    },
+                    "markerGraphics": [
+                      {
+                        "type": "CIMMarkerGraphic",
+                        "geometry": {
+                          "curveRings": [
+                            [
+                              [
+                                0,
+                                5
+                              ],
+                              {
+                                "a": [
+                                  [
+                                    0,
+                                    5
+                                  ],
+                                  [
+                                    1.3446038970933378e-15,
+                                    0
+                                  ],
+                                  0,
+                                  1
+                                ]
+                              }
+                            ]
+                          ]
+                        },
+                        "symbol": {
+                          "type": "CIMPolygonSymbol",
+                          "symbolLayers": [
+                            {
+                              "type": "CIMSolidStroke",
+                              "enable": true,
+                              "capStyle": "Round",
+                              "joinStyle": "Round",
+                              "lineStyle3D": "Strip",
+                              "miterLimit": 10,
+                              "width": 0,
+                              "height3D": 1,
+                              "anchor3D": "Center",
+                              "color": {
+                                "type": "CIMRGBColor",
+                                "values": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ]
+                              }
+                            },
+                            {
+                              "type": "CIMSolidFill",
+                              "enable": true,
+                              "color": {
+                                "type": "CIMRGBColor",
+                                "values": [
+                                  0,
+                                  113,
+                                  254,
+                                  100
+                                ]
+                              }
+                            }
+                          ],
+                          "angleAlignment": "Map"
+                        }
+                      }
+                    ],
+                    "scaleSymbolsProportionally": true,
+                    "respectFrame": true
+                  }
+                ],
+                "haloSize": 1,
+                "scaleX": 1,
+                "angleAlignment": "Display"
+              }
+            },
+            "blendingMode": "Alpha",
+            "attributes": {
+              "type": "PropertySet",
+              "propertySetItems": [
+                "CacheBounds",
+                true,
+                "GlyphBounds",
+                false
+              ]
+            },
+            "placement": "Unspecified",
+            "location": {
+              "x": 125.23320714318055,
+              "y": 50.41695507009055
+            }
+          }
+        },
+        {
+          "type": "CIMGraphicElement",
+          "anchor": "BottomLeftCorner",
+          "name": "Mudflats",
+          "visible": true,
+          "rotationCenter": {
+            "x": 131.23042936540276,
+            "y": 52.886399514535
+          },
+          "graphic": {
+            "type": "CIMParagraphTextGraphic",
+            "symbol": {
+              "type": "CIMSymbolReference",
+              "symbol": {
+                "type": "CIMTextSymbol",
+                "blockProgression": "TTB",
+                "depth3D": 1,
+                "extrapolateBaselines": true,
+                "fontEffects": "Normal",
+                "fontEncoding": "Unicode",
+                "fontFamilyName": "Times New Roman",
+                "fontStyleName": "Regular",
+                "fontType": "TTOpenType",
+                "haloSize": 1,
+                "height": 18,
+                "hinting": "Default",
+                "horizontalAlignment": "Left",
+                "kerning": true,
+                "letterWidth": 100,
+                "ligatures": true,
+                "lineGapType": "ExtraLeading",
+                "symbol": {
+                  "type": "CIMPolygonSymbol",
+                  "symbolLayers": [
+                    {
+                      "type": "CIMSolidFill",
+                      "enable": true,
+                      "color": {
+                        "type": "CIMRGBColor",
+                        "values": [
+                          0,
+                          0,
+                          0,
+                          100
+                        ]
+                      }
+                    }
+                  ],
+                  "angleAlignment": "Map"
+                },
+                "symbol3DProperties": {
+                  "type": "CIM3DSymbolProperties",
+                  "dominantSizeAxis3D": "Z",
+                  "rotationOrder3D": "YXZ",
+                  "scaleZ": 1,
+                  "scaleY": 1
+                },
+                "textCase": "Normal",
+                "textDirection": "LTR",
+                "verticalAlignment": "Center",
+                "verticalGlyphOrientation": "Right",
+                "wordSpacing": 100,
+                "billboardMode3D": "FaceNearPlane"
+              }
+            },
+            "blendingMode": "Alpha",
+            "attributes": {
+              "type": "PropertySet",
+              "propertySetItems": [
+                "ShowOverflow",
+                true,
+                "CheckSpelling",
+                true,
+                "SupportsHyperlinks",
+                true
+              ]
+            },
+            "placement": "Unspecified",
+            "text": "Mudflats",
+            "shape": {
+              "rings": [
+                [
+                  [
+                    131.23042936540276,
+                    52.886399514535
+                  ],
+                  [
+                    131.23042936540276,
+                    61.43814203557931
+                  ],
+                  [
+                    170.75439407955636,
+                    61.43814203557931
+                  ],
+                  [
+                    170.75439407955636,
+                    52.886399514535
+                  ],
+                  [
+                    131.23042936540276,
+                    52.886399514535
+                  ]
+                ]
+              ]
+            },
+            "frame": {
+              "type": "CIMGraphicFrame",
+              "backgroundSymbol": {
+                "type": "CIMSymbolReference",
+                "symbol": {
+                  "type": "CIMPolygonSymbol",
+                  "angleAlignment": "Map"
+                }
+              },
+              "borderSymbol": {
+                "type": "CIMSymbolReference",
+                "symbol": {
+                  "type": "CIMLineSymbol",
+                  "symbolLayers": [
+                    {
+                      "type": "CIMSolidStroke",
+                      "enable": true,
+                      "capStyle": "Round",
+                      "joinStyle": "Miter",
+                      "lineStyle3D": "Strip",
+                      "miterLimit": 10,
+                      "width": 1,
+                      "height3D": 1,
+                      "anchor3D": "Center",
+                      "color": {
+                        "type": "CIMRGBColor",
+                        "values": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              "shadowSymbol": {
+                "type": "CIMSymbolReference",
+                "symbol": {
+                  "type": "CIMPolygonSymbol",
+                  "angleAlignment": "Map"
+                }
+              },
+              "shadowOffsetX": 10,
+              "shadowOffsetY": -10
+            },
+            "columnCount": 1,
+            "columnGap": 5
+          }
+        },
+        {
+          "type": "CIMGraphicElement",
+          "anchor": "BottomLeftCorner",
+          "name": "图面 8",
+          "visible": true,
+          "rotationCenter": {
+            "x": 122.7637626987361,
+            "y": 55.6334818705476
+          },
+          "lockedAspectRatio": true,
+          "graphic": {
+            "type": "CIMPointGraphic",
+            "symbol": {
+              "type": "CIMSymbolReference",
+              "symbol": {
+                "type": "CIMPointSymbol",
+                "symbolLayers": [
+                  {
+                    "type": "CIMVectorMarker",
+                    "enable": true,
+                    "anchorPoint": {
+                      "x": 0,
+                      "y": 0,
+                      "z": 0
+                    },
+                    "anchorPointUnits": "Relative",
+                    "dominantSizeAxis3D": "Y",
+                    "size": 14,
+                    "billboardMode3D": "FaceNearPlane",
+                    "frame": {
+                      "xmin": -5,
+                      "ymin": -5,
+                      "xmax": 5,
+                      "ymax": 5
+                    },
+                    "markerGraphics": [
+                      {
+                        "type": "CIMMarkerGraphic",
+                        "geometry": {
+                          "curveRings": [
+                            [
+                              [
+                                0,
+                                5
+                              ],
+                              {
+                                "a": [
+                                  [
+                                    0,
+                                    5
+                                  ],
+                                  [
+                                    1.3446038970933378e-15,
+                                    0
+                                  ],
+                                  0,
+                                  1
+                                ]
+                              }
+                            ]
+                          ]
+                        },
+                        "symbol": {
+                          "type": "CIMPolygonSymbol",
+                          "symbolLayers": [
+                            {
+                              "type": "CIMSolidStroke",
+                              "enable": true,
+                              "capStyle": "Round",
+                              "joinStyle": "Round",
+                              "lineStyle3D": "Strip",
+                              "miterLimit": 10,
+                              "width": 0,
+                              "height3D": 1,
+                              "anchor3D": "Center",
+                              "color": {
+                                "type": "CIMRGBColor",
+                                "values": [
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ]
+                              }
+                            },
+                            {
+                              "type": "CIMSolidFill",
+                              "enable": true,
+                              "color": {
+                                "type": "CIMRGBColor",
+                                "values": [
+                                  255,
+                                  0,
+                                  197,
+                                  100
+                                ]
+                              }
+                            }
+                          ],
+                          "angleAlignment": "Map"
+                        }
+                      }
+                    ],
+                    "scaleSymbolsProportionally": true,
+                    "respectFrame": true
+                  }
+                ],
+                "haloSize": 1,
+                "scaleX": 1,
+                "angleAlignment": "Display"
+              }
+            },
+            "blendingMode": "Alpha",
+            "attributes": {
+              "type": "PropertySet",
+              "propertySetItems": [
+                "CacheBounds",
+                true,
+                "GlyphBounds",
+                false
+              ]
+            },
+            "placement": "Unspecified",
+            "location": {
+              "x": 125.23320714318055,
+              "y": 58.10292631499205
+            }
+          }
+        },
+        {
+          "type": "CIMGraphicElement",
+          "anchor": "BottomLeftCorner",
+          "name": "标题 1",
+          "visible": true,
+          "rotationCenter": {
+            "x": 118.25875115633733,
+            "y": 61.72628654725716
+          },
+          "graphic": {
+            "type": "CIMParagraphTextGraphic",
+            "symbol": {
+              "type": "CIMSymbolReference",
+              "symbol": {
+                "type": "CIMTextSymbol",
+                "blockProgression": "TTB",
+                "depth3D": 1,
+                "extrapolateBaselines": true,
+                "fontEffects": "Normal",
+                "fontEncoding": "Unicode",
+                "fontFamilyName": "Times New Roman",
+                "fontStyleName": "Bold",
+                "fontType": "TTOpenType",
+                "haloSize": 1,
+                "height": 20,
+                "hinting": "Default",
+                "horizontalAlignment": "Center",
+                "kerning": true,
+                "letterWidth": 100,
+                "ligatures": true,
+                "lineGapType": "ExtraLeading",
+                "symbol": {
+                  "type": "CIMPolygonSymbol",
+                  "symbolLayers": [
+                    {
+                      "type": "CIMSolidFill",
+                      "enable": true,
+                      "color": {
+                        "type": "CIMRGBColor",
+                        "values": [
+                          0,
+                          0,
+                          0,
+                          100
+                        ]
+                      }
+                    }
+                  ],
+                  "angleAlignment": "Map"
+                },
+                "symbol3DProperties": {
+                  "type": "CIM3DSymbolProperties",
+                  "dominantSizeAxis3D": "Z",
+                  "rotationOrder3D": "YXZ",
+                  "scaleZ": 1,
+                  "scaleY": 1
+                },
+                "textCase": "Normal",
+                "textDirection": "LTR",
+                "verticalAlignment": "Bottom",
+                "verticalGlyphOrientation": "Right",
+                "wordSpacing": 100,
+                "billboardMode3D": "FaceNearPlane"
+              }
+            },
+            "blendingMode": "Alpha",
+            "attributes": {
+              "type": "PropertySet",
+              "propertySetItems": [
+                "ShowOverflow",
+                true,
+                "CheckSpelling",
+                true,
+                "SupportsHyperlinks",
+                true
+              ]
+            },
+            "placement": "Unspecified",
+            "text": "Sampling sites",
+            "shape": {
+              "rings": [
+                [
+                  [
+                    118.25875115633733,
+                    61.72628654725716
+                  ],
+                  [
+                    118.25875115633733,
+                    69.39172046652797
+                  ],
+                  [
+                    170.7543940795564,
+                    69.39172046652797
+                  ],
+                  [
+                    170.7543940795564,
+                    61.72628654725716
+                  ],
+                  [
+                    118.25875115633733,
+                    61.72628654725716
+                  ]
+                ]
+              ]
+            },
+            "frame": {
+              "type": "CIMGraphicFrame",
+              "backgroundSymbol": {
+                "type": "CIMSymbolReference",
+                "symbol": {
+                  "type": "CIMPolygonSymbol",
+                  "angleAlignment": "Map"
+                }
+              },
+              "borderSymbol": {
+                "type": "CIMSymbolReference",
+                "symbol": {
+                  "type": "CIMLineSymbol",
+                  "symbolLayers": [
+                    {
+                      "type": "CIMSolidStroke",
+                      "enable": true,
+                      "capStyle": "Round",
+                      "joinStyle": "Miter",
+                      "lineStyle3D": "Strip",
+                      "miterLimit": 10,
+                      "width": 1,
+                      "height3D": 1,
+                      "anchor3D": "Center",
+                      "color": {
+                        "type": "CIMRGBColor",
+                        "values": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              "shadowSymbol": {
+                "type": "CIMSymbolReference",
+                "symbol": {
+                  "type": "CIMPolygonSymbol",
+                  "angleAlignment": "Map"
+                }
+              },
+              "shadowOffsetX": 10,
+              "shadowOffsetY": -10
+            },
+            "columnCount": 1,
+            "columnGap": 5
+          }
+        }
+      ]
+    },
+    {
+      "type": "CIMGraphicElement",
+      "anchor": "BottomLeftCorner",
+      "name": "文本 1",
+      "visible": true,
+      "rotationCenter": {
+        "x": 310.0778908418139,
+        "y": 154.73672525439406
+      },
+      "lockedAspectRatio": true,
+      "graphic": {
+        "type": "CIMTextGraphic",
+        "symbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMTextSymbol",
+            "blockProgression": "TTB",
+            "depth3D": 1,
+            "extrapolateBaselines": true,
+            "fontEffects": "Normal",
+            "fontEncoding": "Unicode",
+            "fontFamilyName": "Times New Roman",
+            "fontStyleName": "Bold Italic",
+            "fontType": "TTOpenType",
+            "haloSize": 1,
+            "height": 20,
+            "hinting": "Default",
+            "horizontalAlignment": "Left",
+            "kerning": true,
+            "letterWidth": 100,
+            "ligatures": true,
+            "lineGapType": "ExtraLeading",
+            "symbol": {
+              "type": "CIMPolygonSymbol",
+              "symbolLayers": [
+                {
+                  "type": "CIMSolidFill",
+                  "enable": true,
+                  "color": {
+                    "type": "CIMRGBColor",
+                    "values": [
+                      0,
+                      92,
+                      230,
+                      100
+                    ]
+                  }
+                }
+              ],
+              "angleAlignment": "Map"
+            },
+            "symbol3DProperties": {
+              "type": "CIM3DSymbolProperties",
+              "dominantSizeAxis3D": "Z",
+              "rotationOrder3D": "YXZ",
+              "scaleZ": 1,
+              "scaleY": 1
+            },
+            "textCase": "Normal",
+            "textDirection": "LTR",
+            "verticalAlignment": "Bottom",
+            "verticalGlyphOrientation": "Right",
+            "wordSpacing": 100,
+            "billboardMode3D": "FaceNearPlane"
+          }
+        },
+        "blendingMode": "Alpha",
+        "attributes": {
+          "type": "PropertySet",
+          "propertySetItems": [
+            "SimpleBounds",
+            true,
+            "CheckSpelling",
+            true,
+            "SupportsHyperlinks",
+            true
+          ]
+        },
+        "placement": "Unspecified",
+        "text": "Bohai Sea",
+        "shape": {
+          "x": 310.25681532098054,
+          "y": 154.73672525439406
+        }
+      }
+    },
+    {
+      "type": "CIMGraphicElement",
+      "anchor": "BottomLeftCorner",
+      "name": "文本 2",
+      "visible": true,
+      "rotationCenter": {
+        "x": 309.08892795118885,
+        "y": 125.42136910268266
+      },
+      "lockedAspectRatio": true,
+      "graphic": {
+        "type": "CIMTextGraphic",
+        "symbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMTextSymbol",
+            "blockProgression": "TTB",
+            "depth3D": 1,
+            "extrapolateBaselines": true,
+            "fontEffects": "Normal",
+            "fontEncoding": "Unicode",
+            "fontFamilyName": "Times New Roman",
+            "fontStyleName": "Bold Italic",
+            "fontType": "TTOpenType",
+            "haloSize": 1,
+            "height": 20,
+            "hinting": "Default",
+            "horizontalAlignment": "Left",
+            "kerning": true,
+            "letterWidth": 100,
+            "ligatures": true,
+            "lineGapType": "ExtraLeading",
+            "symbol": {
+              "type": "CIMPolygonSymbol",
+              "symbolLayers": [
+                {
+                  "type": "CIMSolidFill",
+                  "enable": true,
+                  "color": {
+                    "type": "CIMRGBColor",
+                    "values": [
+                      0,
+                      92,
+                      230,
+                      100
+                    ]
+                  }
+                }
+              ],
+              "angleAlignment": "Map"
+            },
+            "symbol3DProperties": {
+              "type": "CIM3DSymbolProperties",
+              "dominantSizeAxis3D": "Z",
+              "rotationOrder3D": "YXZ",
+              "scaleZ": 1,
+              "scaleY": 1
+            },
+            "textCase": "Normal",
+            "textDirection": "LTR",
+            "verticalAlignment": "Bottom",
+            "verticalGlyphOrientation": "Right",
+            "wordSpacing": 100,
+            "billboardMode3D": "FaceNearPlane"
+          }
+        },
+        "blendingMode": "Alpha",
+        "attributes": {
+          "type": "PropertySet",
+          "propertySetItems": [
+            "SimpleBounds",
+            true,
+            "CheckSpelling",
+            true,
+            "SupportsHyperlinks",
+            true
+          ]
+        },
+        "placement": "Unspecified",
+        "text": "Yellow Sea",
+        "shape": {
+          "x": 309.08892795118885,
+          "y": 125.42136910268266
+        }
+      }
+    },
+    {
+      "type": "CIMGraphicElement",
+      "anchor": "BottomLeftCorner",
+      "name": "文本 3",
+      "visible": true,
+      "rotationCenter": {
+        "x": 310.0778908418139,
+        "y": 96.10601295097129
+      },
+      "lockedAspectRatio": true,
+      "graphic": {
+        "type": "CIMTextGraphic",
+        "symbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMTextSymbol",
+            "blockProgression": "TTB",
+            "depth3D": 1,
+            "extrapolateBaselines": true,
+            "fontEffects": "Normal",
+            "fontEncoding": "Unicode",
+            "fontFamilyName": "Times New Roman",
+            "fontStyleName": "Bold Italic",
+            "fontType": "TTOpenType",
+            "haloSize": 1,
+            "height": 20,
+            "hinting": "Default",
+            "horizontalAlignment": "Left",
+            "kerning": true,
+            "letterWidth": 100,
+            "ligatures": true,
+            "lineGapType": "ExtraLeading",
+            "symbol": {
+              "type": "CIMPolygonSymbol",
+              "symbolLayers": [
+                {
+                  "type": "CIMSolidFill",
+                  "enable": true,
+                  "color": {
+                    "type": "CIMRGBColor",
+                    "values": [
+                      0,
+                      92,
+                      230,
+                      100
+                    ]
+                  }
+                }
+              ],
+              "angleAlignment": "Map"
+            },
+            "symbol3DProperties": {
+              "type": "CIM3DSymbolProperties",
+              "dominantSizeAxis3D": "Z",
+              "rotationOrder3D": "YXZ",
+              "scaleZ": 1,
+              "scaleY": 1
+            },
+            "textCase": "Normal",
+            "textDirection": "LTR",
+            "verticalAlignment": "Bottom",
+            "verticalGlyphOrientation": "Right",
+            "wordSpacing": 100,
+            "billboardMode3D": "FaceNearPlane"
+          }
+        },
+        "blendingMode": "Alpha",
+        "attributes": {
+          "type": "PropertySet",
+          "propertySetItems": [
+            "SimpleBounds",
+            true,
+            "CheckSpelling",
+            true,
+            "SupportsHyperlinks",
+            true
+          ]
+        },
+        "placement": "Unspecified",
+        "text": "East China Sea",
+        "shape": {
+          "x": 310.32560698764723,
+          "y": 96.10601295097129
+        }
+      }
+    },
+    {
+      "type": "CIMGraphicElement",
+      "anchor": "BottomLeftCorner",
+      "name": "文本 4",
+      "visible": true,
+      "rotationCenter": {
+        "x": 255.7283517395648,
+        "y": 46.90796727614683
+      },
+      "lockedAspectRatio": true,
+      "graphic": {
+        "type": "CIMTextGraphic",
+        "symbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMTextSymbol",
+            "blockProgression": "TTB",
+            "depth3D": 1,
+            "extrapolateBaselines": true,
+            "fontEffects": "Normal",
+            "fontEncoding": "Unicode",
+            "fontFamilyName": "Times New Roman",
+            "fontStyleName": "Bold Italic",
+            "fontType": "TTOpenType",
+            "haloSize": 1,
+            "height": 20,
+            "hinting": "Default",
+            "horizontalAlignment": "Left",
+            "kerning": true,
+            "letterWidth": 100,
+            "ligatures": true,
+            "lineGapType": "ExtraLeading",
+            "symbol": {
+              "type": "CIMPolygonSymbol",
+              "symbolLayers": [
+                {
+                  "type": "CIMSolidFill",
+                  "enable": true,
+                  "color": {
+                    "type": "CIMRGBColor",
+                    "values": [
+                      0,
+                      92,
+                      230,
+                      100
+                    ]
+                  }
+                }
+              ],
+              "angleAlignment": "Map"
+            },
+            "symbol3DProperties": {
+              "type": "CIM3DSymbolProperties",
+              "dominantSizeAxis3D": "Z",
+              "rotationOrder3D": "YXZ",
+              "scaleZ": 1,
+              "scaleY": 1
+            },
+            "textCase": "Normal",
+            "textDirection": "LTR",
+            "verticalAlignment": "Bottom",
+            "verticalGlyphOrientation": "Right",
+            "wordSpacing": 100,
+            "billboardMode3D": "FaceNearPlane"
+          }
+        },
+        "blendingMode": "Alpha",
+        "attributes": {
+          "type": "PropertySet",
+          "propertySetItems": [
+            "SimpleBounds",
+            true,
+            "CheckSpelling",
+            true,
+            "SupportsHyperlinks",
+            true
+          ]
+        },
+        "placement": "Unspecified",
+        "text": "South China Sea",
+        "shape": {
+          "x": 255.88313298956479,
+          "y": 46.90796727614683
+        }
+      }
+    }
+  ],
+  "page": {
+    "type": "CIMPage",
+    "height": 297,
+    "width": 420,
+    "units": {
+      "uwkid": 1025
+    },
+    "showRulers": true,
+    "showGuides": true,
+    "smallestRulerDivision": 0.01,
+    "showMargin": true
+  },
+  "dateExported": {
+    "type": "TimeInstant",
+    "start": 1784378936149
+  },
+  "datePrinted": {
+    "type": "TimeInstant"
+  },
+  "colorModel": "RGB",
+  "rGBColorProfile": "sRGB IEC61966-2.1",
+  "cMYKColorProfile": "U.S. Web Coated (SWOP) v2",
+  "defaultColorVisionDeficiencyMode": "None"
+}

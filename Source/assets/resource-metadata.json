@@ -1,0 +1,1198 @@
+{
+  "resource_root": "C:\\GIS\\Automatic_arcgispro_resources",
+  "default_crs": {
+    "name": "Asia_Lambert_Conformal_Conic",
+    "wkid": 102012,
+    "wkt": "PROJCS[\"Asia_Lambert_Conformal_Conic\",GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Lambert_Conformal_Conic\"],PARAMETER[\"False_Easting\",0.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",105.0],PARAMETER[\"Standard_Parallel_1\",30.0],PARAMETER[\"Standard_Parallel_2\",62.0],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]];-35331000 -24043700 10000;-100000 10000;-100000 10000;0.001;0.001;0.001;IsHighPrecision"
+  },
+  "datasets": [
+    {
+      "path": "行政区划\\1.洲际边界\\Asia.shp",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        -180.0,
+        -10.92965316772461,
+        180.0,
+        81.29054260253906
+      ],
+      "fields": [
+        {
+          "name": "FID",
+          "type": "OID"
+        },
+        {
+          "name": "Shape",
+          "type": "Geometry"
+        },
+        {
+          "name": "CONTINENT",
+          "type": "String"
+        }
+      ]
+    },
+    {
+      "path": "行政区划\\1.洲际边界\\continent.shp",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        -180.0,
+        -90.0,
+        180.0,
+        83.62359619140625
+      ],
+      "fields": [
+        {
+          "name": "FID",
+          "type": "OID"
+        },
+        {
+          "name": "Shape",
+          "type": "Geometry"
+        },
+        {
+          "name": "CONTINENT",
+          "type": "String"
+        }
+      ]
+    },
+    {
+      "path": "行政区划\\1.洲际边界\\world.shp",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        -180.0,
+        -90.0,
+        180.0,
+        83.59603881835938
+      ],
+      "fields": [
+        {
+          "name": "FID",
+          "type": "OID"
+        },
+        {
+          "name": "Shape",
+          "type": "Geometry"
+        },
+        {
+          "name": "NAME",
+          "type": "String"
+        },
+        {
+          "name": "FIPS_CODE",
+          "type": "String"
+        },
+        {
+          "name": "WB_CNTRY",
+          "type": "String"
+        },
+        {
+          "name": "REGION",
+          "type": "String"
+        },
+        {
+          "name": "CONTINENT",
+          "type": "String"
+        },
+        {
+          "name": "CAPITAL",
+          "type": "String"
+        },
+        {
+          "name": "FAO",
+          "type": "String"
+        },
+        {
+          "name": "GA_MEMB_YR",
+          "type": "Integer"
+        },
+        {
+          "name": "IAEA",
+          "type": "String"
+        },
+        {
+          "name": "IBRD",
+          "type": "String"
+        },
+        {
+          "name": "IMF",
+          "type": "String"
+        },
+        {
+          "name": "OPEC",
+          "type": "String"
+        },
+        {
+          "name": "UNESCO",
+          "type": "String"
+        },
+        {
+          "name": "WHO",
+          "type": "String"
+        },
+        {
+          "name": "WMO",
+          "type": "String"
+        },
+        {
+          "name": "ID",
+          "type": "Integer"
+        }
+      ]
+    },
+    {
+      "path": "行政区划\\1.洲际边界\\world2.shp",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        -179.99999999990004,
+        -89.99999999990001,
+        180.00000000010002,
+        83.59603881853673
+      ],
+      "fields": [
+        {
+          "name": "FID",
+          "type": "OID"
+        },
+        {
+          "name": "Shape",
+          "type": "Geometry"
+        },
+        {
+          "name": "OBJECTID",
+          "type": "Integer"
+        },
+        {
+          "name": "Shape_Leng",
+          "type": "Double"
+        },
+        {
+          "name": "Shape_Area",
+          "type": "Double"
+        }
+      ]
+    },
+    {
+      "path": "行政区划\\2.省\\省.shp",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        73.498962,
+        3.832541,
+        135.087387,
+        53.558498
+      ],
+      "fields": [
+        {
+          "name": "FID",
+          "type": "OID"
+        },
+        {
+          "name": "Shape",
+          "type": "Geometry"
+        },
+        {
+          "name": "省名",
+          "type": "String"
+        },
+        {
+          "name": "省代码",
+          "type": "Double"
+        }
+      ]
+    },
+    {
+      "path": "行政区划\\3.市\\市.shp",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        73.49896199959676,
+        3.832541000267099,
+        135.0873870001102,
+        53.558497999882945
+      ],
+      "fields": [
+        {
+          "name": "FID",
+          "type": "OID"
+        },
+        {
+          "name": "Shape",
+          "type": "Geometry"
+        },
+        {
+          "name": "市名",
+          "type": "String"
+        },
+        {
+          "name": "市代码",
+          "type": "Double"
+        },
+        {
+          "name": "省名",
+          "type": "String"
+        },
+        {
+          "name": "省代码",
+          "type": "Double"
+        }
+      ]
+    },
+    {
+      "path": "行政区划\\4.县\\县.shp",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        73.49896199959676,
+        3.832541000267099,
+        135.0873870001102,
+        53.558497999882945
+      ],
+      "fields": [
+        {
+          "name": "FID",
+          "type": "OID"
+        },
+        {
+          "name": "Shape",
+          "type": "Geometry"
+        },
+        {
+          "name": "县名",
+          "type": "String"
+        },
+        {
+          "name": "县代码",
+          "type": "Double"
+        },
+        {
+          "name": "市名",
+          "type": "String"
+        },
+        {
+          "name": "市代码",
+          "type": "Double"
+        },
+        {
+          "name": "省名",
+          "type": "String"
+        },
+        {
+          "name": "省代码",
+          "type": "Double"
+        }
+      ]
+    },
+    {
+      "path": "行政区划\\5.乡镇\\乡镇级行政区划合集.shp",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        73.502355,
+        18.375697,
+        135.0873769630001,
+        53.56165719400008
+      ],
+      "fields": [
+        {
+          "name": "FID",
+          "type": "OID"
+        },
+        {
+          "name": "Shape",
+          "type": "Geometry"
+        },
+        {
+          "name": "gml_id",
+          "type": "String"
+        },
+        {
+          "name": "Name",
+          "type": "String"
+        },
+        {
+          "name": "layer",
+          "type": "String"
+        },
+        {
+          "name": "code",
+          "type": "String"
+        },
+        {
+          "name": "grade",
+          "type": "Integer"
+        }
+      ]
+    },
+    {
+      "path": "行政区划\\6.十段线_中国陆上边界线_海岸线_国界线\\中国海岸线.shp",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        108.12133026138252,
+        18.16089630172297,
+        124.41548156702078,
+        41.05752563470034
+      ],
+      "fields": [
+        {
+          "name": "FID",
+          "type": "OID"
+        },
+        {
+          "name": "Shape",
+          "type": "Geometry"
+        },
+        {
+          "name": "OBJECTID",
+          "type": "Integer"
+        },
+        {
+          "name": "FID_provin",
+          "type": "Integer"
+        },
+        {
+          "name": "AREA",
+          "type": "Single"
+        },
+        {
+          "name": "PERIMETER",
+          "type": "Single"
+        },
+        {
+          "name": "LEVEL1_",
+          "type": "Integer"
+        },
+        {
+          "name": "LEVEL1_ID",
+          "type": "Integer"
+        },
+        {
+          "name": "AD2004",
+          "type": "Integer"
+        },
+        {
+          "name": "NAME2004",
+          "type": "String"
+        },
+        {
+          "name": "Shape_Leng",
+          "type": "Double"
+        }
+      ]
+    },
+    {
+      "path": "行政区划\\6.十段线_中国陆上边界线_海岸线_国界线\\中国陆上边界线.shp",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        73.5254360206564,
+        21.1666688970437,
+        135.08930154108492,
+        53.51067715399317
+      ],
+      "fields": [
+        {
+          "name": "FID",
+          "type": "OID"
+        },
+        {
+          "name": "Shape",
+          "type": "Geometry"
+        },
+        {
+          "name": "NAME",
+          "type": "String"
+        },
+        {
+          "name": "type",
+          "type": "String"
+        }
+      ]
+    },
+    {
+      "path": "行政区划\\6.十段线_中国陆上边界线_海岸线_国界线\\十段线.shp",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        108.20076274087465,
+        3.407817476967183,
+        122.78943638249069,
+        24.57207815678208
+      ],
+      "fields": [
+        {
+          "name": "FID",
+          "type": "OID"
+        },
+        {
+          "name": "Shape",
+          "type": "Geometry"
+        },
+        {
+          "name": "FID_1",
+          "type": "Double"
+        }
+      ]
+    },
+    {
+      "path": "行政区划\\6.十段线_中国陆上边界线_海岸线_国界线\\国界线.shp",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        73.49896199999998,
+        3.832541000000027,
+        135.08738700000004,
+        53.558498000000014
+      ],
+      "fields": [
+        {
+          "name": "FID",
+          "type": "OID"
+        },
+        {
+          "name": "Shape",
+          "type": "Geometry"
+        },
+        {
+          "name": "Id",
+          "type": "Integer"
+        }
+      ]
+    },
+    {
+      "path": "土地利用\\CLCD_v01_2005_albert.tif",
+      "crs_name": "unknown",
+      "wkid": 0,
+      "wkt": "PROJCS[\"unknown\",GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Albers\"],PARAMETER[\"False_Easting\",0.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",105.0],PARAMETER[\"Standard_Parallel_1\",25.0],PARAMETER[\"Standard_Parallel_2\",47.0],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]];-17330600 -4694200 259864033.984426;-100000 10000;-100000 10000;0.001;0.001;0.001;IsHighPrecision",
+      "extent": [
+        -2629624.7830456714,
+        1871881.5596752735,
+        2211715.2169543286,
+        5924251.5596752735
+      ],
+      "width": 161378,
+      "height": 135079,
+      "cell_width": 30.0,
+      "cell_height": 30.0,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "土地利用\\CLCD_v01_2010_albert.tif",
+      "crs_name": "unknown",
+      "wkid": 0,
+      "wkt": "PROJCS[\"unknown\",GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Albers\"],PARAMETER[\"False_Easting\",0.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",105.0],PARAMETER[\"Standard_Parallel_1\",25.0],PARAMETER[\"Standard_Parallel_2\",47.0],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]];-17330600 -4694200 259864033.984426;-100000 10000;-100000 10000;0.001;0.001;0.001;IsHighPrecision",
+      "extent": [
+        -2629624.7830456714,
+        1871881.5596752735,
+        2211715.2169543286,
+        5924251.5596752735
+      ],
+      "width": 161378,
+      "height": 135079,
+      "cell_width": 30.0,
+      "cell_height": 30.0,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "土地利用\\CLCD_v01_2015_albert.tif",
+      "crs_name": "unknown",
+      "wkid": 0,
+      "wkt": "PROJCS[\"unknown\",GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Albers\"],PARAMETER[\"False_Easting\",0.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",105.0],PARAMETER[\"Standard_Parallel_1\",25.0],PARAMETER[\"Standard_Parallel_2\",47.0],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]];-17330600 -4694200 259864033.984426;-100000 10000;-100000 10000;0.001;0.001;0.001;IsHighPrecision",
+      "extent": [
+        -2629624.7830456714,
+        1871881.5596752735,
+        2211715.2169543286,
+        5924251.5596752735
+      ],
+      "width": 161378,
+      "height": 135079,
+      "cell_width": 30.0,
+      "cell_height": 30.0,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "土地利用\\CLCD_v01_2019_albert.tif",
+      "crs_name": "unknown",
+      "wkid": 0,
+      "wkt": "PROJCS[\"unknown\",GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Albers\"],PARAMETER[\"False_Easting\",0.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",105.0],PARAMETER[\"Standard_Parallel_1\",25.0],PARAMETER[\"Standard_Parallel_2\",47.0],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]];-17330600 -4694200 259864033.984426;-100000 10000;-100000 10000;0.001;0.001;0.001;IsHighPrecision",
+      "extent": [
+        -2629624.7830456714,
+        1871881.5596752735,
+        2211715.2169543286,
+        5924251.5596752735
+      ],
+      "width": 161378,
+      "height": 135079,
+      "cell_width": 30.0,
+      "cell_height": 30.0,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "土地利用\\CLCD_v01_2023_albert.tif",
+      "crs_name": "unknown",
+      "wkid": 0,
+      "wkt": "PROJCS[\"unknown\",GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Albers\"],PARAMETER[\"False_Easting\",0.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",105.0],PARAMETER[\"Standard_Parallel_1\",25.0],PARAMETER[\"Standard_Parallel_2\",47.0],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]];-17330600 -4694200 259864033.984426;-100000 10000;-100000 10000;0.001;0.001;0.001;IsHighPrecision",
+      "extent": [
+        -2629624.7830456714,
+        1871881.5596752735,
+        2211715.2169543286,
+        5924251.5596752735
+      ],
+      "width": 161378,
+      "height": 135079,
+      "cell_width": 30.0,
+      "cell_height": 30.0,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\上海市_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        120.85291666666667,
+        30.69152777777778,
+        122.05652777777779,
+        31.87291666666667
+      ],
+      "width": 4333,
+      "height": 4253,
+      "cell_width": 0.00027777777777777875,
+      "cell_height": 0.000277777777777778,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\云南省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        97.52708333333334,
+        21.142083333333318,
+        106.19736111111112,
+        29.225416666666664
+      ],
+      "width": 31213,
+      "height": 29100,
+      "cell_width": 0.000277777777777778,
+      "cell_height": 0.000277777777777778,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\内蒙古自治区_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        97.17152777777778,
+        37.4068055555556,
+        126.06680555555548,
+        53.334583333333335
+      ],
+      "width": 104023,
+      "height": 57340,
+      "cell_width": 0.00027777777777777696,
+      "cell_height": 0.0002777777777777769,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\北京市_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        115.41736111111112,
+        39.44236111111112,
+        117.50902777777779,
+        41.05930555555556
+      ],
+      "width": 7530,
+      "height": 5821,
+      "cell_width": 0.00027777777777777805,
+      "cell_height": 0.0002777777777777774,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\台湾省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        119.31486111111111,
+        21.896527777777766,
+        122.0001388888889,
+        25.93875
+      ],
+      "width": 9667,
+      "height": 14552,
+      "cell_width": 0.0002777777777777785,
+      "cell_height": 0.0002777777777777785,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\吉林省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        121.63958333333333,
+        40.86430555555562,
+        131.31124999999992,
+        46.3026388888889
+      ],
+      "width": 34818,
+      "height": 19578,
+      "cell_width": 0.00027777777777777534,
+      "cell_height": 0.0002777777777777752,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\四川省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        97.34736111111111,
+        26.047916666666673,
+        108.54319444444444,
+        34.315694444444446
+      ],
+      "width": 40305,
+      "height": 29764,
+      "cell_width": 0.0002777777777777776,
+      "cell_height": 0.0002777777777777776,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\天津市_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        116.7026388888889,
+        38.55486111111112,
+        118.06013888888889,
+        40.25208333333334
+      ],
+      "width": 4887,
+      "height": 6110,
+      "cell_width": 0.00027777777777777523,
+      "cell_height": 0.00027777777777777555,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\宁夏回族自治区_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        104.28458333333334,
+        35.23847222222224,
+        107.66236111111111,
+        39.38819444444445
+      ],
+      "width": 12160,
+      "height": 14939,
+      "cell_width": 0.0002777777777777768,
+      "cell_height": 0.0002777777777777769,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\安徽省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        114.87875000000001,
+        29.39513888888891,
+        119.64597222222221,
+        34.652638888888895
+      ],
+      "width": 17162,
+      "height": 18927,
+      "cell_width": 0.0002777777777777766,
+      "cell_height": 0.0002777777777777767,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\山东省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        114.81041666666667,
+        34.37736111111113,
+        122.70652777777775,
+        38.40041666666667
+      ],
+      "width": 28426,
+      "height": 14483,
+      "cell_width": 0.00027777777777777675,
+      "cell_height": 0.00027777777777777696,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\山西省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        110.23041666666667,
+        34.58375,
+        114.56375000000001,
+        40.74541666666667
+      ],
+      "width": 15600,
+      "height": 22182,
+      "cell_width": 0.0002777777777777784,
+      "cell_height": 0.0002777777777777779,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\广东省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        109.66513888888889,
+        20.22291666666667,
+        117.30430555555554,
+        25.520138888888887
+      ],
+      "width": 27501,
+      "height": 19070,
+      "cell_width": 0.0002777777777777773,
+      "cell_height": 0.00027777777777777734,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\广西壮族自治区_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        104.44652777777779,
+        20.90208333333334,
+        112.0573611111111,
+        26.388749999999998
+      ],
+      "width": 27399,
+      "height": 19752,
+      "cell_width": 0.00027777777777777724,
+      "cell_height": 0.0002777777777777771,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\新疆维吾尔自治区_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        73.50041666666668,
+        34.3345833333334,
+        96.38486111111104,
+        49.18375
+      ],
+      "width": 82384,
+      "height": 53457,
+      "cell_width": 0.0002777777777777767,
+      "cell_height": 0.00027777777777777664,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\未定国界_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        124.1601388888889,
+        39.80680555555559,
+        130.64013888888883,
+        42.89041666666667
+      ],
+      "width": 23328,
+      "height": 11101,
+      "cell_width": 0.0002777777777777749,
+      "cell_height": 0.0002777777777777746,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\江苏省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        116.35569444444445,
+        30.760138888888903,
+        121.92819444444444,
+        35.127638888888896
+      ],
+      "width": 20061,
+      "height": 15723,
+      "cell_width": 0.00027777777777777734,
+      "cell_height": 0.0002777777777777773,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\江西省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        113.57208333333334,
+        24.48736111111115,
+        118.48291666666664,
+        30.079583333333332
+      ],
+      "width": 17679,
+      "height": 20132,
+      "cell_width": 0.00027777777777777593,
+      "cell_height": 0.0002777777777777758,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\河北省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        113.4551388888889,
+        36.04875000000001,
+        119.84958333333333,
+        42.615972222222226
+      ],
+      "width": 23020,
+      "height": 23642,
+      "cell_width": 0.00027777777777777724,
+      "cell_height": 0.0002777777777777774,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\河南省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        110.35597222222223,
+        31.384305555555585,
+        116.64569444444443,
+        36.36680555555556
+      ],
+      "width": 22643,
+      "height": 17937,
+      "cell_width": 0.0002777777777777766,
+      "cell_height": 0.0002777777777777763,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\浙江省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        118.02291666666667,
+        27.143194444444447,
+        122.83513888888889,
+        31.182916666666667
+      ],
+      "width": 17324,
+      "height": 14543,
+      "cell_width": 0.0002777777777777775,
+      "cell_height": 0.00027777777777777767,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\海南省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        108.61486111111113,
+        17.99986111111111,
+        112.0001388888889,
+        20.161527777777774
+      ],
+      "width": 12187,
+      "height": 7782,
+      "cell_width": 0.0002777777777777774,
+      "cell_height": 0.0002777777777777776,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\湖北省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        108.3626388888889,
+        29.03263888888891,
+        116.1334722222222,
+        33.27319444444445
+      ],
+      "width": 27975,
+      "height": 15266,
+      "cell_width": 0.0002777777777777766,
+      "cell_height": 0.00027777777777777664,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\湖南省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        108.78625000000001,
+        24.64291666666667,
+        114.25708333333334,
+        30.129027777777775
+      ],
+      "width": 19695,
+      "height": 19750,
+      "cell_width": 0.00027777777777777767,
+      "cell_height": 0.0002777777777777774,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\澳门特别行政区_DEM_30m分辨率_SRTM数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        113.52902777777778,
+        22.109583333333333,
+        113.59875000000001,
+        22.217083333333335
+      ],
+      "width": 251,
+      "height": 387,
+      "cell_width": 0.0002777777777777894,
+      "cell_height": 0.00027777777777778217,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\甘肃省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        92.33819444444445,
+        32.596250000000026,
+        108.70958333333331,
+        42.79513888888889
+      ],
+      "width": 58937,
+      "height": 36716,
+      "cell_width": 0.0002777777777777773,
+      "cell_height": 0.0002777777777777772,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\福建省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        115.84680555555556,
+        23.566805555555547,
+        120.72291666666668,
+        28.317361111111108
+      ],
+      "width": 17554,
+      "height": 17102,
+      "cell_width": 0.000277777777777778,
+      "cell_height": 0.0002777777777777781,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\西藏自治区_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        78.39291666666668,
+        26.853194444444675,
+        99.11569444444396,
+        36.484861111111115
+      ],
+      "width": 74602,
+      "height": 34674,
+      "cell_width": 0.0002777777777777711,
+      "cell_height": 0.00027777777777777106,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\贵州省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        103.59958333333334,
+        24.62069444444444,
+        109.55652777777779,
+        29.22458333333333
+      ],
+      "width": 21445,
+      "height": 16574,
+      "cell_width": 0.00027777777777777783,
+      "cell_height": 0.0002777777777777778,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\辽宁省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        118.8401388888889,
+        38.72152777777783,
+        125.7868055555555,
+        43.48902777777778
+      ],
+      "width": 25008,
+      "height": 17163,
+      "cell_width": 0.0002777777777777752,
+      "cell_height": 0.0002777777777777748,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\重庆市_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        105.28986111111112,
+        28.164583333333344,
+        110.19625,
+        32.20430555555556
+      ],
+      "width": 17663,
+      "height": 14543,
+      "cell_width": 0.0002777777777777775,
+      "cell_height": 0.0002777777777777772,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\陕西省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        105.48847222222223,
+        31.706805555555604,
+        111.24263888888886,
+        39.58291666666667
+      ],
+      "width": 20715,
+      "height": 28354,
+      "cell_width": 0.0002777777777777762,
+      "cell_height": 0.00027777777777777615,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\青海省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        89.40069444444445,
+        31.600694444444535,
+        103.0693055555554,
+        39.21319444444445
+      ],
+      "width": 49207,
+      "height": 27405,
+      "cell_width": 0.00027777777777777447,
+      "cell_height": 0.0002777777777777744,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\香港特别行政区_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        113.84041666666667,
+        22.154861111111106,
+        114.44208333333334,
+        22.56208333333333
+      ],
+      "width": 2166,
+      "height": 1466,
+      "cell_width": 0.00027777777777778103,
+      "cell_height": 0.0002777777777777788,
+      "nodata": "0.0",
+      "bands": 1
+    },
+    {
+      "path": "全国分省dem\\黑龙江省_DEM_30m分辨率_NASA数据.tif",
+      "crs_name": "GCS_WGS_1984",
+      "wkid": 4326,
+      "wkt": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]];-400 -400 11258999068426.2;-100000 10000;-100000 10000;8.98315284119521E-09;0.001;0.001;IsHighPrecision",
+      "extent": [
+        121.18402777777779,
+        43.42319444444456,
+        135.08986111111096,
+        53.56152777777778
+      ],
+      "width": 50061,
+      "height": 36498,
+      "cell_width": 0.0002777777777777747,
+      "cell_height": 0.00027777777777777474,
+      "nodata": "0.0",
+      "bands": 1
+    }
+  ]
+}
